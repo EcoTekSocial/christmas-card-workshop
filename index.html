@@ -1,0 +1,1899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>You've got a Christmas card 💌</title>
+<meta name="description" content="Open it. There's a surprise inside, and then you get to make something cozy.">
+<meta property="og:title" content="You've got a Christmas card 💌">
+<meta property="og:description" content="Open it. There's a surprise inside.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500;1,9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--obsidian:#0D0D0F;--platinum:#F3F2F4;--pewter:#AAA9AE;--garnet:#9E1F3A;--vivid:#C52A48;--rose:#E04A60;--gold-l:#d4b870;
+--garnet-metal:linear-gradient(135deg,#4A0B16 0%,#8E1931 22%,#E04A60 46%,#B52240 67%,#5C0D1C 100%);
+--silver-metal:linear-gradient(135deg,#626168 0%,#A8A7AD 24%,#F3F2F4 47%,#C9C9CE 65%,#74737A 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Inter,system-ui,sans-serif;color:var(--platinum);background:var(--obsidian);overflow-x:hidden;-webkit-font-smoothing:antialiased;min-height:100vh}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(1200px 520px at 50% 115%,rgba(158,31,58,.55),transparent 70%),radial-gradient(700px 300px at 50% 108%,rgba(224,74,96,.14),transparent 70%),radial-gradient(900px 600px at 50% -10%,rgba(201,201,206,.07),transparent 70%),var(--obsidian)}
+.fireglow{position:fixed;left:0;right:0;bottom:-120px;height:420px;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 50% 100%,rgba(224,74,96,.35),rgba(158,31,58,.12) 45%,transparent 70%);animation:flicker 3.2s infinite ease-in-out}
+@keyframes flicker{0%,100%{opacity:.75}20%{opacity:.95}35%{opacity:.7}55%{opacity:1}70%{opacity:.8}85%{opacity:.92}}
+#snow{position:fixed;inset:0;z-index:1;pointer-events:none}
+#lights{position:fixed;top:0;left:0;width:100%;height:70px;z-index:3;pointer-events:none}
+.bulb{animation:twinkle 2.6s infinite ease-in-out}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.35}}
+#intro{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:24px;background:radial-gradient(800px 500px at 50% 60%,rgba(158,31,58,.25),rgba(13,13,15,.92) 70%);backdrop-filter:blur(6px);transition:opacity .8s ease,visibility .8s}
+#intro.hide{opacity:0;visibility:hidden}
+.intro-card{max-width:580px;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-l);font-weight:600}
+.intro-card h1{font-family:Fraunces,serif;font-weight:600;font-size:clamp(42px,8.5vw,76px);line-height:1;margin:16px 0 14px;color:var(--platinum)}
+.intro-card h1 em{font-style:italic;color:var(--rose)}
+.intro-card p{color:var(--pewter);font-size:17px;line-height:1.6;margin:0 auto 26px;max-width:460px}
+.intro-art{width:170px;height:150px;margin:0 auto 4px;display:block}
+.hint{font-size:13px;color:var(--pewter);margin-top:16px;opacity:.8}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:16px;background:var(--garnet-metal);color:#fff;box-shadow:0 10px 30px rgba(158,31,58,.45),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .15s ease,box-shadow .2s,opacity .2s;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(197,42,72,.55),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn:active{transform:translateY(1px) scale(.98)}
+.btn[disabled]{opacity:.35;pointer-events:none;box-shadow:none}
+.btn.big{padding:18px 34px;font-size:18px}
+.btn-ghost{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid rgba(201,201,206,.28);color:var(--platinum);background:rgba(255,255,255,.03);transition:background .2s,border-color .2s;touch-action:manipulation}
+.btn-ghost:hover{background:rgba(255,255,255,.08);border-color:rgba(201,201,206,.5)}
+#app{position:relative;z-index:5;min-height:100vh;display:flex;flex-direction:column;padding:62px 18px 24px;max-width:1180px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-family:Fraunces,serif;font-size:22px;font-weight:600}
+.brand em{font-style:italic;color:var(--rose)}
+.audio{display:flex;gap:8px;align-items:center}
+.icon-btn{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(201,201,206,.22);background:rgba(255,255,255,.04);font-size:17px;transition:background .2s}
+.icon-btn:hover{background:rgba(255,255,255,.1)}
+.icon-btn.off{opacity:.4}
+.now{font-size:12px;color:var(--pewter);max-width:160px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.now b{color:var(--gold-l);font-weight:600}
+.steps{display:flex;gap:6px;margin:16px 0 6px;justify-content:center}
+.steps span{height:5px;flex:1;max-width:64px;border-radius:9px;background:rgba(201,201,206,.15);transition:background .4s}
+.steps span.on{background:var(--garnet-metal)}
+.steps span.cur{background:var(--silver-metal)}
+.layout{flex:1;display:grid;grid-template-columns:1fr;gap:14px;align-items:center}
+@media (min-width:900px){.layout{grid-template-columns:1.1fr .9fr;gap:34px}}
+@media (max-width:899px){.stage{min-height:0}#art{max-height:44vh}#app{padding-top:56px}.panel{padding:22px 18px 18px}}
+.stage{position:relative;display:flex;align-items:center;justify-content:center;min-height:330px}
+.stage::before{content:"";position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(224,74,96,.22),rgba(201,201,206,.06) 45%,transparent 70%);filter:blur(10px);transition:all .8s}
+body.done .stage::before{width:100%;background:radial-gradient(circle,rgba(224,74,96,.38),rgba(201,201,206,.1) 45%,transparent 70%)}
+#art{position:relative;width:min(100%,520px);height:auto;max-height:60vh;touch-action:none;overflow:visible;transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+body.done #art{transform:scale(1.03)}
+#wreathG{transform-box:view-box;transform-origin:200px 22px}
+#toast{position:absolute;top:4%;left:50%;transform:translate(-50%,-10px);background:rgba(22,22,25,.88);border:1px solid rgba(201,201,206,.2);padding:10px 18px;border-radius:999px;font-size:14px;font-weight:500;white-space:nowrap;opacity:0;transition:all .35s;pointer-events:none;z-index:4;max-width:92%;overflow:hidden;text-overflow:ellipsis}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.float{position:absolute;font-family:Fraunces,serif;font-style:italic;font-size:30px;color:var(--gold-l);pointer-events:none;animation:floatUp 1.6s ease-out forwards;z-index:4;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+@keyframes floatUp{0%{opacity:0;transform:translateY(10px) scale(.8)}20%{opacity:1}100%{opacity:0;transform:translateY(-90px) scale(1.15)}}
+.panel{background:linear-gradient(180deg,rgba(34,34,38,.82),rgba(22,22,25,.82));border:1px solid rgba(201,201,206,.14);border-radius:26px;padding:26px 24px 22px;box-shadow:0 30px 80px rgba(0,0,0,.45);backdrop-filter:blur(10px)}
+.step{display:none;animation:fadeIn .45s ease}
+.step.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.step-label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-l);font-weight:600}
+.step h2{font-family:Fraunces,serif;font-weight:600;font-size:clamp(28px,4.4vw,38px);line-height:1.08;margin:8px 0}
+.step h2 em{font-style:italic;color:var(--rose)}
+.step p.sub{color:var(--pewter);font-size:15px;line-height:1.55;margin-bottom:18px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:10px}
+.opt{border:1px solid rgba(201,201,206,.18);background:rgba(255,255,255,.03);border-radius:18px;padding:14px 8px 12px;text-align:center;font-size:13px;font-weight:600;transition:all .2s;display:flex;flex-direction:column;align-items:center;gap:9px;touch-action:manipulation}
+.opt:hover{border-color:rgba(201,201,206,.45);background:rgba(255,255,255,.06)}
+.opt.sel{border-color:var(--rose);background:rgba(158,31,58,.18);box-shadow:0 0 0 3px rgba(224,74,96,.18),0 10px 26px rgba(158,31,58,.25)}
+.sw{width:44px;height:44px;border-radius:50%;box-shadow:inset 0 -6px 10px rgba(0,0,0,.35),inset 0 4px 8px rgba(255,255,255,.25),0 4px 10px rgba(0,0,0,.4);border:2px solid rgba(212,184,112,.6)}
+.list{display:flex;flex-direction:column;gap:9px}
+.list .opt{flex-direction:row;text-align:left;padding:12px 14px;gap:14px}
+.list .opt .sw{width:36px;height:36px;flex:none}
+.list .opt small{display:block;font-weight:400;color:var(--pewter);font-size:12.5px;margin-top:2px}
+.list .opt svg{width:40px;height:40px;flex:none}
+.proj-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.proj-cards .opt{padding:18px 12px 16px;font-size:16px;gap:8px}
+.proj-cards .opt svg{width:84px;height:84px}
+.proj-cards .opt small{display:block;font-weight:400;color:var(--pewter);font-size:12.5px;line-height:1.4}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:10px 15px;border-radius:999px;border:1px solid rgba(201,201,206,.22);background:rgba(255,255,255,.03);font-size:14px;font-weight:500;transition:all .2s;touch-action:manipulation}
+.chip:hover{border-color:rgba(201,201,206,.5)}
+.chip.sel{background:rgba(158,31,58,.25);border-color:var(--rose);color:#fff}
+.chip .chk{display:inline-block;width:16px;opacity:0;transition:opacity .2s}
+.chip.sel .chk{opacity:1}
+.mini-lbl{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--pewter);margin:16px 0 8px;font-weight:600}
+.meter{position:relative;height:16px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid rgba(201,201,206,.18);overflow:hidden;margin:18px 0 8px}
+.meter .fill{position:absolute;left:0;top:0;bottom:0;width:0;transition:width .08s linear}
+.meter .zone{position:absolute;top:0;bottom:0;background:rgba(212,184,112,.18);border-left:1px dashed rgba(212,184,112,.7);border-right:1px dashed rgba(212,184,112,.7)}
+.meter-legend{display:flex;justify-content:space-between;font-size:12px;color:var(--pewter)}
+.status{min-height:24px;font-size:15px;margin-top:12px;font-weight:500}
+.hold{width:100%;margin-top:16px;padding:20px;font-size:18px}
+.hold.pouring{transform:scale(.97);box-shadow:0 0 0 6px rgba(224,74,96,.2),0 10px 30px rgba(158,31,58,.5)}
+.bar{height:10px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden;margin:14px 0 10px}
+.bar i{display:block;height:100%;width:0;background:var(--silver-metal);transition:width .15s}
+.count{display:flex;align-items:baseline;gap:12px;margin:6px 0 14px}
+.count b{font-family:Fraunces,serif;font-size:64px;line-height:1;color:var(--platinum)}
+.count span{color:var(--pewter);font-size:15px}
+.mbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mbtns .btn-ghost{padding:14px 10px}
+.mbtns .btn-ghost:last-child:nth-child(odd){grid-column:1/-1}
+.mmsg{min-height:22px;color:var(--gold-l);font-style:italic;font-family:Fraunces,serif;font-size:18px;margin-top:14px}
+input.name{width:100%;padding:16px 18px;border-radius:16px;border:1px solid rgba(201,201,206,.25);background:rgba(0,0,0,.25);color:var(--platinum);font:500 18px Inter,sans-serif;outline:none;transition:border-color .2s,box-shadow .2s}
+input.name:focus{border-color:var(--rose);box-shadow:0 0 0 4px rgba(224,74,96,.15)}
+label.lbl{display:block;font-size:13px;color:var(--pewter);margin:4px 0 8px;font-weight:500}
+.recipe{list-style:none;margin:14px 0 4px;display:flex;flex-direction:column;gap:8px}
+.recipe li{display:flex;gap:10px;font-size:15px;align-items:baseline}
+.recipe li span{color:var(--pewter);min-width:96px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;flex:none}
+.done-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.done-actions .btn,.done-actions .full{grid-column:1/-1}
+.signoff{margin-top:20px;padding-top:16px;border-top:1px solid rgba(201,201,206,.12);font-family:Fraunces,serif;font-style:italic;font-size:19px;color:var(--gold-l);text-align:center}
+.steam path{fill:none;stroke:#fff;stroke-width:7;stroke-linecap:round;opacity:0;animation:rise var(--dur,4s) ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes rise{0%{opacity:0;transform:translateY(12px) scale(.7,.5)}25%{opacity:.5}70%{opacity:.22}100%{opacity:0;transform:translateY(-50px) scale(1.2,1.25)}}
+.twk{animation:twinkle 1.8s infinite ease-in-out}
+.ripple{animation:ripple .9s ease-out forwards;transform-box:fill-box;transform-origin:center}
+@keyframes ripple{from{opacity:.7;transform:scale(.3)}to{opacity:0;transform:scale(1.6)}}
+@media (prefers-reduced-motion:reduce){.twk,.bulb{animation:none}}
+#card{position:fixed;inset:0;z-index:20;overflow-y:auto;padding:70px 20px 30px;background:radial-gradient(800px 500px at 50% 60%,rgba(158,31,58,.25),rgba(13,13,15,.95) 70%);backdrop-filter:blur(6px);transition:opacity .6s ease,visibility .6s}
+#card.hide{opacity:0;visibility:hidden}
+.cwrap{max-width:560px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.cv{display:none;animation:fadeIn .6s ease}
+.cv.on{display:block}
+.cv h1{font-family:Fraunces,serif;font-weight:600;font-size:clamp(34px,7vw,54px);line-height:1.05;margin:14px 0 12px}
+.cv h1 em{font-style:italic;color:var(--rose)}
+.cv p.lead{color:var(--pewter);font-size:16px;line-height:1.6;margin:0 auto 20px;max-width:460px}
+#env{position:relative;display:block;width:min(86vw,340px);aspect-ratio:17/11;margin:28px auto 20px;perspective:900px;filter:drop-shadow(0 26px 40px rgba(0,0,0,.55));transition:transform .3s}
+#env:hover{transform:translateY(-4px) rotate(-1deg)}
+#env span{position:absolute;display:block}
+.env-back{inset:0;background:#e3d5b8;border-radius:10px;z-index:0}
+.env-letter{left:6%;right:6%;top:8%;bottom:10%;background:#fffaf0;border-radius:6px;z-index:1;transition:transform .9s cubic-bezier(.3,1.2,.5,1) .4s;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.env-front{inset:0;background:linear-gradient(180deg,#f7efdd,#efe3cb);border-radius:10px;z-index:2;clip-path:polygon(0 0,50% 54%,100% 0,100% 100%,0 100%)}
+.env-flap{left:0;right:0;top:0;height:60%;background:linear-gradient(180deg,#f3e8d2,#e2d2b2);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s ease;z-index:3}
+#env .seal{left:50%;top:52%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--garnet-metal);display:grid;place-items:center;color:#f3dc9a;font-size:24px;z-index:4;box-shadow:0 6px 14px rgba(0,0,0,.4),inset 0 2px 3px rgba(255,255,255,.3);animation:sealPulse 2s infinite ease-in-out;transition:opacity .3s,transform .3s}
+@keyframes sealPulse{0%,100%{box-shadow:0 6px 14px rgba(0,0,0,.4),inset 0 2px 3px rgba(255,255,255,.3),0 0 0 0 rgba(224,74,96,.5)}50%{box-shadow:0 6px 14px rgba(0,0,0,.4),inset 0 2px 3px rgba(255,255,255,.3),0 0 0 12px rgba(224,74,96,0)}}
+.env-to{left:0;right:0;bottom:15%;font:italic 700 clamp(20px,5.6vw,27px) Fraunces,Georgia,serif;color:#9E1F3A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 14px}
+.env-from{left:0;right:0;bottom:6%;font-size:12.5px;color:#7a6a58;letter-spacing:.08em}
+#env.open .env-flap{transform:rotateX(180deg);z-index:0}
+#env.open .seal{opacity:0;transform:scale(.4)}
+#env.open .env-letter{transform:translateY(-58%)}
+.letter{background:#fffaf0;color:#3a2a22;border-radius:14px;padding:34px 28px 28px;text-align:left;box-shadow:0 30px 70px rgba(0,0,0,.55);margin:10px 0 22px;border:1px solid #e6d7b9;outline:1px solid rgba(158,31,58,.35);outline-offset:-9px}
+.l-dear{font:italic 700 28px Fraunces,Georgia,serif;color:#9E1F3A;margin-bottom:12px}
+#lMsg{font:400 18px/1.6 Fraunces,Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.l-made{margin-top:14px;padding:12px 14px;border-radius:10px;background:#f3e8d2;font-size:15px;line-height:1.5;display:none}
+.l-sign{font:italic 600 22px Fraunces,Georgia,serif;color:#9E1F3A;margin-top:16px;text-align:right}
+.cform{text-align:left;display:grid;gap:12px;margin:6px 0 16px}
+.cform .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+textarea.name{width:100%;padding:16px 18px;border-radius:16px;border:1px solid rgba(201,201,206,.25);background:rgba(0,0,0,.25);color:var(--platinum);font:500 16px/1.5 Inter,sans-serif;outline:none;min-height:108px;resize:vertical;display:block}
+textarea.name:focus{border-color:var(--rose);box-shadow:0 0 0 4px rgba(224,74,96,.15)}
+.linkbox{margin:14px 0}
+.linkbox input{font-size:16px;padding:14px}
+.crow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.crow .btn{grid-column:1/-1}
+.clink{display:inline-block;margin:16px 8px 0;color:var(--pewter);font-size:14px;text-decoration:underline;text-underline-offset:3px}
+#cardClose{position:absolute;top:58px;left:16px;z-index:2}
+.cfoot,.foot{font-size:12.5px;color:var(--pewter);text-align:center;margin-top:26px;line-height:1.8}
+.cfoot a,.foot a{color:var(--gold-l)}
+.proj-cards{grid-template-columns:repeat(3,1fr)}
+@media (max-width:620px){.proj-cards{grid-template-columns:1fr}.proj-cards .opt{flex-direction:row;text-align:left;padding:12px 16px;gap:14px}.proj-cards .opt svg{width:62px;height:62px;flex:none}}
+body.pick .layout{grid-template-columns:1fr}
+body.pick .stage{display:none}
+body.pick .panel{max-width:780px;margin:0 auto;width:100%}
+.done-actions .full{grid-column:1/-1}
+#mug{position:relative;width:min(100%,520px);height:auto;max-height:58vh;touch-action:none;overflow:visible;transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+body.done #mug{transform:scale(1.04)}
+#mug.sip{transform:rotate(-7deg) translateY(-12px) scale(1.07)!important}
+#steam path{stroke-width:9}
+.bob{animation:bob 3.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.2px)}}
+#stream{transition:opacity .2s}
+#kettle{transition:transform .35s ease}
+.meter .zone{left:80%;width:17%}
+.sips{font-size:13px;color:var(--pewter);text-align:center;margin-top:10px}
+body.warm .bg{filter:saturate(1.25) brightness(1.15);transition:filter .6s}
+@media (max-width:899px){#mug{max-height:44vh}}
+</style>
+</head>
+<body>
+<script>
+/* =====================================================================
+YOUR SETTINGS. Change only what is inside the quotes in this block.
+===================================================================== */
+window.CARD_SETTINGS = {
+hostName: "Kim",                              // your first name
+signoff: "Let's start the fun! ♥ Kim",        // line under every finished creation
+imageLine: "Made by the fire with Kim ♥",     // line on the saved picture
+myLink: "",                                   // optional: your own website or offer link
+myLinkLabel: "",                              // optional: the words people tap for that link
+privacyUrl: "https://app.activateai.pro/p/SHjPHkR",   // optional: your privacy policy
+termsUrl: "https://app.activateai.pro/p/TZrkL685A8"   // optional: your terms of service
+};
+/* ===== END OF SETTINGS. Please leave the "Built on ACTivate AI" line as it is. ===== */
+</script>
+<div class="bg"></div>
+<div class="fireglow"></div>
+<canvas id="snow"></canvas>
+<svg id="lights" aria-hidden="true"></svg>
+<div id="card">
+<button class="btn-ghost" id="cardClose" style="display:none">← Back</button>
+<div class="cwrap">
+<div class="cv" id="envView">
+<div class="eyebrow">You've got a Christmas card</div>
+<button id="env" aria-label="Open your Christmas card"><span class="env-back"></span><span class="env-letter"></span><span class="env-front"><span class="env-to" id="envTo"></span><span class="env-from" id="envFrom"></span></span><span class="env-flap"></span><span class="seal">✦</span></button>
+<div class="hint">Tap the seal to open it. Turn your sound on first 🔊</div>
+</div>
+<div class="cv" id="letterView">
+<div class="letter"><div class="l-dear" id="lDear"></div><div id="lMsg"></div><div class="l-made" id="lMade"></div><div class="l-sign" id="lSign"></div></div>
+<button class="btn big" id="giftBtn">Open your gift 🎁</button>
+</div>
+<div class="cv" id="makeView">
+<div class="eyebrow" id="makeEyebrow">Fireside Christmas Cards</div>
+<h1 id="makeTitle">Send a card with a <em>surprise</em> inside</h1>
+<p class="lead" id="makeLead"></p>
+<div class="cform">
+<div class="two"><div><label class="lbl" for="cFrom">Your name</label><input class="name" id="cFrom" maxlength="30" placeholder="Your name" autocomplete="given-name"></div><div><label class="lbl" for="cTo">Their name</label><input class="name" id="cTo" maxlength="30" placeholder="Their name" autocomplete="off"></div></div>
+<div><label class="lbl" for="cMsg">Your message</label><textarea class="name" id="cMsg" maxlength="280"></textarea></div>
+<div class="chips" id="starters"></div>
+</div>
+<button class="btn big" id="sealBtn">Seal my card ✉️</button>
+<div><a href="#" class="clink" id="skipLink">Or skip the card and just play</a></div>
+</div>
+<div class="cv" id="shareView">
+<div class="eyebrow">Signed and sealed</div>
+<h1>Your card is <em>ready</em></h1>
+<p class="lead" id="shareLead"></p>
+<div class="linkbox"><input class="name" id="cLink" readonly aria-label="Your card link"></div>
+<div class="crow"><button class="btn big" id="shareBtn">Send it 💌</button><button class="btn-ghost" id="copyBtn">Copy the link</button><button class="btn-ghost" id="previewBtn">See what they'll see</button></div>
+<div><a href="#" class="clink" id="anotherLink">Write another card</a><a href="#" class="clink" id="playLink">Make something for myself</a></div>
+</div>
+<div class="cfoot"></div>
+</div>
+</div>
+<main id="app">
+<header>
+<div class="brand">The Holiday <em>Workshop</em></div>
+<div class="audio">
+<div class="now" id="now">♪ <b>Warming up…</b></div>
+<button class="icon-btn" id="musicBtn" title="Music on/off" aria-label="Music on or off">🎵</button>
+<button class="icon-btn" id="skipBtn" title="Next song" aria-label="Next song">⏭</button>
+<button class="icon-btn" id="fireBtn" title="Fireplace sounds on/off" aria-label="Fireplace sounds on or off">🔥</button>
+</div>
+</header>
+<div class="steps" id="steps"></div>
+<div class="layout">
+<section class="stage" id="stage">
+<div id="toast"></div>
+<svg id="art" viewBox="0 0 400 420" role="img" aria-label="Your holiday creation">
+<defs>
+<filter id="f-glow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="f-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="f-shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+<radialGradient id="g-bshade" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient>
+<radialGradient id="g-oven" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#E04A60" stop-opacity=".55"/><stop offset="1" stop-color="#E04A60" stop-opacity="0"/></radialGradient>
+<pattern id="p-plaid" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#B52240"/><rect width="8" height="16" fill="#1a0b0e" opacity=".5"/><rect width="16" height="8" fill="#1a0b0e" opacity=".5"/></pattern>
+<mask id="m-bite" maskUnits="userSpaceOnUse" x="0" y="-40" width="400" height="480"><rect x="0" y="-40" width="400" height="480" fill="#fff"/><g id="biteHoles" fill="#000"></g></mask>
+</defs>
+<g id="wreathG">
+<g id="hanger"></g>
+<ellipse cx="200" cy="395" rx="120" ry="12" fill="#000" opacity=".45" filter="url(#f-shadow)"/>
+<g id="wBase"></g>
+<g id="sprigs"></g>
+<g id="wxBack"></g>
+<g id="lightsL"></g>
+<g id="ornL"></g>
+<g id="wxFront"></g>
+<g id="bannerL"></g>
+<g id="bellsL"></g>
+<g id="bowL"></g>
+<circle id="wrapGlint" r="6" fill="#fff" opacity="0" filter="url(#f-glow)"/>
+</g>
+<g id="houseG" style="display:none">
+<ellipse id="ovenGlow" cx="200" cy="260" rx="200" ry="190" fill="url(#g-oven)" opacity="0"/>
+<ellipse cx="200" cy="378" rx="150" ry="13" fill="#000" opacity=".5" filter="url(#f-shadow)"/>
+<g id="hxBack"></g>
+<g id="houseBody" mask="url(#m-bite)">
+<g id="houseShell"></g>
+<g id="candyL"></g>
+</g>
+<g id="hxFront"></g>
+<g id="smokeL" class="steam" filter="url(#f-blur)"></g>
+<circle id="pipeTip" r="5" fill="#fffaf3" opacity="0" stroke="rgba(0,0,0,.25)"/>
+</g>
+</svg>
+<svg id="mug" style="display:none" viewBox="0 -30 400 440" role="img" aria-label="Your cup of cocoa">
+<defs>
+<linearGradient id="g-garnet" x1="0" x2="1"><stop offset="0" stop-color="#3a0912"/><stop offset=".24" stop-color="#9E1F3A"/><stop offset=".37" stop-color="#D4465F"/><stop offset=".55" stop-color="#9E1F3A"/><stop offset="1" stop-color="#3a0912"/></linearGradient>
+<linearGradient id="g-silver" x1="0" x2="1"><stop offset="0" stop-color="#47474d"/><stop offset=".24" stop-color="#A8A7AD"/><stop offset=".37" stop-color="#F6F5F7"/><stop offset=".6" stop-color="#A8A7AD"/><stop offset="1" stop-color="#47474d"/></linearGradient>
+<linearGradient id="g-obsidian" x1="0" x2="1"><stop offset="0" stop-color="#050506"/><stop offset=".26" stop-color="#26262b"/><stop offset=".37" stop-color="#4a4a52"/><stop offset=".58" stop-color="#1c1c20"/><stop offset="1" stop-color="#050506"/></linearGradient>
+<linearGradient id="g-snow" x1="0" x2="1"><stop offset="0" stop-color="#a9a7ad"/><stop offset=".25" stop-color="#ecebee"/><stop offset=".38" stop-color="#ffffff"/><stop offset=".62" stop-color="#e2e1e5"/><stop offset="1" stop-color="#8f8e94"/></linearGradient>
+<pattern id="p-stripe" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+<rect width="34" height="34" fill="#F6F5F7"/><rect width="15" height="34" fill="#9E1F3A"/>
+</pattern>
+<linearGradient id="g-shade" x1="0" x2="1">
+<stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset=".22" stop-color="#000" stop-opacity="0"/>
+<stop offset=".34" stop-color="#fff" stop-opacity=".22"/><stop offset=".44" stop-color="#fff" stop-opacity="0"/>
+<stop offset=".75" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".6"/>
+</linearGradient>
+<linearGradient id="g-interior" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c2c31"/><stop offset=".55" stop-color="#121214"/><stop offset="1" stop-color="#050506"/></linearGradient>
+<radialGradient id="g-liquid" cx=".42" cy=".38" r=".75"><stop id="lq1" offset="0" stop-color="#8a5233"/><stop id="lq2" offset="1" stop-color="#5e3322"/></radialGradient>
+<linearGradient id="g-mallow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#f6f2ec"/><stop offset="1" stop-color="#d9d3cc"/></linearGradient>
+<radialGradient id="g-toast" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#fff7ea"/><stop offset=".55" stop-color="#f0d7a8"/><stop offset=".85" stop-color="#c98b4a"/><stop offset="1" stop-color="#8a5226"/></radialGradient>
+<linearGradient id="g-cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e4e1dd"/></linearGradient>
+<linearGradient id="g-spoon" x1="0" x2="1"><stop offset="0" stop-color="#74737A"/><stop offset=".45" stop-color="#F3F2F4"/><stop offset="1" stop-color="#8d8c93"/></linearGradient>
+<filter id="cf-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4.5"/></filter>
+<filter id="cf-shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+<clipPath id="c-open"><ellipse cx="190" cy="150" rx="104" ry="27"/></clipPath>
+<clipPath id="c-above"><rect x="-200" y="-400" width="800" height="550"/><ellipse cx="190" cy="150" rx="104" ry="27"/></clipPath>
+</defs>
+<ellipse cx="190" cy="392" rx="128" ry="18" fill="#000" opacity=".6" filter="url(#cf-shadow)"/>
+<path id="handle" d="M296 188 C 388 172, 392 332, 286 330" fill="none" stroke="url(#g-garnet)" stroke-width="25" stroke-linecap="round"/>
+<path id="handleShade" d="M296 188 C 388 172, 392 332, 286 330" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="25" stroke-linecap="round" transform="translate(2 3)"/>
+<path id="body" d="M75 150 L92 385 A98 22 0 0 0 288 385 L305 150 Z" fill="url(#g-garnet)"/>
+<path d="M75 150 L92 385 A98 22 0 0 0 288 385 L305 150 Z" fill="url(#g-shade)"/>
+<g id="decal" opacity=".85"></g>
+<text id="mugName" x="190" y="300" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-weight="700" font-size="32" paint-order="stroke"></text>
+<ellipse id="rimOuter" cx="190" cy="150" rx="115" ry="34" fill="#B52240" stroke="#d4b870" stroke-width="1.6" stroke-opacity=".85"/>
+<ellipse cx="190" cy="150" rx="104" ry="27" fill="url(#g-interior)"/>
+<g clip-path="url(#c-open)">
+<ellipse id="liquid" cx="190" cy="355" rx="90" ry="19" fill="url(#g-liquid)"/>
+<ellipse id="sheen" cx="160" cy="350" rx="40" ry="5" fill="#fff" opacity=".08"/>
+<g id="swirl"></g>
+<g id="speckles"></g>
+<g id="ripples"></g>
+</g>
+<g clip-path="url(#c-above)"><path id="stream" d="" fill="none" stroke="#6b3b24" stroke-width="9" stroke-linecap="round" opacity="0"/></g>
+<g id="mallowLayer" clip-path="url(#c-above)"></g>
+<g id="toppingLayer" clip-path="url(#c-above)"></g>
+<g id="spoon" clip-path="url(#c-above)"></g>
+<g id="steam" class="steam" filter="url(#cf-blur)" opacity="0"></g>
+<g id="kettle" opacity="0">
+<clipPath id="c-dec"><path d="M38 8 L62 8 L62 34 C62 40 92 52 92 82 C92 104 78 114 50 114 C22 114 8 104 8 82 C8 52 38 40 38 34 Z"/></clipPath>
+<path d="M38 8 L62 8 L62 34 C62 40 92 52 92 82 C92 104 78 114 50 114 C22 114 8 104 8 82 C8 52 38 40 38 34 Z" fill="rgba(255,255,255,.07)"/>
+<g clip-path="url(#c-dec)"><g id="decLiquid"><rect id="decFill" x="-60" y="40" width="220" height="200" fill="url(#g-liquid)"/><rect id="decTop" x="-60" y="40" width="220" height="2.5" fill="#fff" opacity=".18"/></g></g>
+<path d="M62 9 L76 3 Q79 3 77 7 L63 15 Z" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.7)" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M38 8 L62 8 L62 34 C62 40 92 52 92 82 C92 104 78 114 50 114 C22 114 8 104 8 82 C8 52 38 40 38 34 Z" fill="none" stroke="rgba(255,255,255,.62)" stroke-width="1.8"/>
+<path d="M20 66 C14 78 14 94 22 104" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" opacity=".55"/>
+<path d="M43 12 L43 32" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+<ellipse cx="50" cy="111" rx="34" ry="3" fill="#fff" opacity=".12"/>
+<rect x="36" y="18" width="28" height="7" rx="2" fill="url(#g-spoon)"/>
+<rect x="36" y="24" width="28" height="1.5" fill="#d4b870" opacity=".9"/>
+</g>
+</svg>
+</section>
+<section class="panel" aria-live="polite">
+<div class="step" data-step="0" data-proj="all">
+<div class="step-label">Your gift</div>
+<h2 id="pickTitle">What are we <em>making</em>?</h2>
+<p class="sub" id="pickSub">Pick one to start. When you finish, you can come back and make the others too.</p>
+<div class="proj-cards" id="projOpts">
+<button class="opt" data-id="cocoa"><svg viewBox="0 0 84 84"><path d="M34 22 q-4 -6 0 -12 M42 22 q-4 -6 0 -12 M50 22 q-4 -6 0 -12" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".5"/><path d="M58 40 C76 37 76 64 57 64" fill="none" stroke="#9E1F3A" stroke-width="6" stroke-linecap="round"/><path d="M18 34 L22 70 A20 5 0 0 0 62 70 L66 34 Z" fill="#9E1F3A"/><ellipse cx="42" cy="34" rx="24" ry="6" fill="#C52A48"/><ellipse cx="42" cy="34" rx="20" ry="4.5" fill="#5a3020"/><rect x="33" y="29" width="8" height="6" rx="2" fill="#fbf7f2"/><rect x="43" y="30" width="8" height="6" rx="2" fill="#f3efe9"/></svg><span>Hot Cocoa<small>Pour, stir and pile on the marshmallows</small></span></button>
+<button class="opt" data-id="wreath"><svg viewBox="0 0 84 84"><circle cx="42" cy="44" r="25" fill="none" stroke="#25573a" stroke-width="13"/><circle cx="42" cy="44" r="25" fill="none" stroke="#37744a" stroke-width="5" stroke-dasharray="2 5"/><circle cx="24" cy="36" r="4" fill="#C52A48"/><circle cx="60" cy="52" r="4" fill="#d4b870"/><circle cx="34" cy="66" r="4" fill="#C9C9CE"/><path d="M42 19 C31 8 21 16 26 23 C30 27 38 23 42 19 Z M42 19 C53 8 63 16 58 23 C54 27 46 23 42 19 Z" fill="#9E1F3A"/><rect x="38" y="15" width="8" height="8" rx="2" fill="#C52A48"/></svg><span>Holiday Wreath<small>Greenery, lights, ornaments and a big bow</small></span></button>
+<button class="opt" data-id="house"><svg viewBox="0 0 84 84"><rect x="18" y="40" width="48" height="36" fill="#c98a4b"/><polygon points="10,44 42,16 74,44 74,52 42,24 10,52" fill="#a96b34"/><path d="M10 48 L42 20 L74 48" fill="none" stroke="#fffaf3" stroke-width="3" stroke-linecap="round"/><rect x="36" y="56" width="12" height="20" rx="6" fill="#7a4a24"/><rect x="22" y="50" width="10" height="10" fill="#ffd77a"/><rect x="52" y="50" width="10" height="10" fill="#ffd77a"/><circle cx="30" cy="36" r="3" fill="#C52A48"/><circle cx="42" cy="27" r="3" fill="#4cc38a"/><circle cx="54" cy="36" r="3" fill="#ffd166"/></svg><span>Gingerbread House<small>Bake it, ice it, load it with candy</small></span></button>
+</div>
+</div>
+<!-- COCOA -->
+<div class="step" data-step="1" data-proj="cocoa">
+<div class="step-label">Step 1 of 7</div>
+<h2>Pick your <em>mug</em></h2>
+<p class="sub">Every good cup starts with the right mug. Which one feels like you?</p>
+<div class="grid" id="mugOpts"></div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next>Next: the cocoa →</button></div>
+</div>
+<!-- 2 Flavor -->
+<div class="step" data-step="2" data-proj="cocoa">
+<div class="step-label">Step 2 of 7</div>
+<h2>Choose your <em>cocoa</em></h2>
+<p class="sub">What are we sipping tonight?</p>
+<div class="list" id="flavorOpts"></div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next>Next: pour it →</button></div>
+</div>
+<!-- 3 Pour -->
+<div class="step" data-step="3" data-proj="cocoa">
+<div class="step-label">Step 3 of 7</div>
+<h2>Pour it <em>in</em></h2>
+<p class="sub">First pick how hot you like it. Then press and hold to pour, and let go when it's right where you want it.</p>
+<div class="chips" id="heatOpts"></div>
+<div class="meter"><div class="zone"></div><div class="fill" id="pourFill"></div></div>
+<div class="meter-legend"><span>Empty</span><span>Sweet spot ✦</span></div>
+<button class="btn hold" id="holdBtn">Press &amp; hold to pour</button>
+<div class="status" id="pourStatus"></div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next id="pourNext" disabled>Next: stir →</button></div>
+</div>
+<!-- 4 Stir -->
+<div class="step" data-step="4" data-proj="cocoa">
+<div class="step-label">Step 4 of 7</div>
+<h2>Give it a <em>stir</em></h2>
+<p class="sub">Drag your finger or mouse in circles around the mug to mix it all in. Three good swirls should do it.</p>
+<div class="bar"><i id="stirBar"></i></div>
+<div class="status" id="stirStatus">Round and round we go…</div>
+<div class="nav"><button class="btn-ghost" id="autoStir">Stir it for me</button><button class="btn" data-next id="stirNext" disabled>Next: marshmallows →</button></div>
+</div>
+<!-- 5 Mallows -->
+<div class="step" data-step="5" data-proj="cocoa">
+<div class="step-label">Step 5 of 7</div>
+<h2>The <em>marshmallows</em></h2>
+<p class="sub">This is the best part. Add as many as you want, or tap the mug to drop one exactly where you like.</p>
+<div class="count"><b id="mCount">0</b><span id="mWord">marshmallows</span></div>
+<div class="mbtns">
+<button class="btn-ghost" id="addMini">+ Mini</button>
+<button class="btn-ghost" id="addJumbo">+ Jumbo</button>
+<button class="btn-ghost" id="addHandful">+ A whole handful</button>
+<button class="btn-ghost" id="undoM">− Take one out</button>
+</div>
+<div class="chips" style="margin-top:12px"><button class="chip" id="toastBtn"><span class="chk">✓</span>Toast them by the fire</button></div>
+<div class="mmsg" id="mMsg">Go on, they're free.</div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next>Next: toppings →</button></div>
+</div>
+<!-- 6 Toppings -->
+<div class="step" data-step="6" data-proj="cocoa">
+<div class="step-label">Step 6 of 7</div>
+<h2>Finishing <em>touches</em></h2>
+<p class="sub">Pick as many as you like. More is more this time of year.</p>
+<div class="chips" id="topOpts"></div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next>Next: make it yours →</button></div>
+</div>
+<!-- 7 Serve -->
+<div class="step" data-step="7" data-proj="cocoa">
+<div class="step-label">Step 7 of 7</div>
+<h2>Put your <em>name</em> on it</h2>
+<p class="sub">So nobody walks off with your cocoa.</p>
+<label class="lbl" for="nameIn">Name on the mug</label>
+<input class="name" id="nameIn" maxlength="14" placeholder="Your name" autocomplete="given-name">
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" id="serveBtn">Serve it steaming hot ☕</button></div>
+</div>
+<!-- Done -->
+<div class="step" data-step="8" data-proj="cocoa">
+<div class="step-label">Order up</div>
+<h2 id="doneTitle">Your cocoa is <em>ready</em></h2>
+<ul class="recipe" id="recipe"></ul>
+<div class="done-actions">
+<button class="btn big" id="sipBtn">Take a sip</button>
+<button class="btn-ghost" id="blowBtn">Blow on it 🌬️</button>
+<button class="btn-ghost" id="saveBtn">Save my cocoa 📸</button>
+<button class="btn-ghost" id="againBtn" style="grid-column:1/-1">Make another cup</button>
+</div>
+<div class="sips" id="sips"></div>
+<div class="signoff">Cocoa's on me. Let's start the fun! ♥ Kim</div>
+</div>
+<!-- WREATH -->
+<div class="step" data-step="1" data-proj="wreath">
+<div class="step-label">Step 2 of 7</div>
+<h2>Pick your <em>greenery</em></h2>
+<p class="sub">Every great wreath starts with good greens. Which ones are we working with?</p>
+<div class="list" id="greenOpts"></div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next>Next: wrap it →</button></div>
+</div>
+<div class="step" data-step="2" data-proj="wreath">
+<div class="step-label">Step 3 of 7</div>
+<h2>Wrap the <em>ring</em></h2>
+<p class="sub">Press and hold to tuck the greenery in all the way around. Let go any time to admire your work.</p>
+<div class="meter"><div class="zone" style="left:85%;width:15%"></div><div class="fill" id="wrapFill" style="background:linear-gradient(90deg,#173d24,#37744a)"></div></div>
+<div class="meter-legend"><span>Bare</span><span>Full &amp; fluffy ✦</span></div>
+<button class="btn hold" id="wrapBtn">Press &amp; hold to wrap</button>
+<div class="status" id="wrapStatus"></div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next id="wrapNext" disabled>Next: lights →</button></div>
+</div>
+<div class="step" data-step="3" data-proj="wreath">
+<div class="step-label">Step 4 of 7</div>
+<h2>String the <em>lights</em></h2>
+<p class="sub">Pick your lights, then drag your finger or mouse in circles around the wreath to wind them on. Two laps does it.</p>
+<div class="chips" id="lightOpts"></div>
+<div class="bar"><i id="lightBar"></i></div>
+<div class="status" id="lightStatus">Round and round we go…</div>
+<div class="nav"><button class="btn-ghost" id="autoLights">Wind them for me</button><button class="btn" data-next id="lightNext" disabled>Next: ornaments →</button></div>
+</div>
+<div class="step" data-step="4" data-proj="wreath">
+<div class="step-label">Step 5 of 7</div>
+<h2>Hang the <em>ornaments</em></h2>
+<p class="sub">Add as many as you want, or tap the wreath to hang one exactly where you like.</p>
+<div class="count"><b id="oCount">0</b><span id="oWord">ornaments</span></div>
+<div class="mbtns">
+<button class="btn-ghost" id="addBauble">+ Bauble</button>
+<button class="btn-ghost" id="addCone">+ Pinecone</button>
+<button class="btn-ghost" id="addBerry">+ Holly berries</button>
+<button class="btn-ghost" id="addOHandful">+ A whole handful</button>
+<button class="btn-ghost" id="undoO">− Take one off</button>
+</div>
+<div class="mmsg" id="oMsg">Go on, deck it out.</div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next>Next: the bow →</button></div>
+</div>
+<div class="step" data-step="5" data-proj="wreath">
+<div class="step-label">Step 6 of 7</div>
+<h2>Tie it with a <em>bow</em></h2>
+<p class="sub">Pick your ribbon, where it sits, and any extras. More is more this time of year.</p>
+<div class="grid" id="bowOpts"></div>
+<div class="mini-lbl">Bow goes on the</div>
+<div class="chips" id="bowPosOpts"></div>
+<div class="mini-lbl">Extras</div>
+<div class="chips" id="wxOpts"></div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next>Next: make it yours →</button></div>
+</div>
+<div class="step" data-step="6" data-proj="wreath">
+<div class="step-label">Step 7 of 7</div>
+<h2>Put your <em>name</em> on it</h2>
+<p class="sub">It goes on a ribbon banner across the wreath.</p>
+<label class="lbl" for="wName">Name on the banner</label>
+<input class="name" id="wName" maxlength="16" placeholder="Your name" autocomplete="off">
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" id="wServe">Hang it up 🔔</button></div>
+</div>
+<div class="step" data-step="7" data-proj="wreath">
+<div class="step-label">All done</div>
+<h2>Your wreath is <em>ready</em></h2>
+<ul class="recipe" id="wRecipe"></ul>
+<div class="done-actions">
+<button class="btn big" id="hangBtn">Hang it on the door 🔔</button>
+<button class="btn-ghost" id="wLitBtn">Lights on / off 💡</button>
+<button class="btn-ghost" id="wSave">Save my wreath 📸</button>
+<button class="btn-ghost" id="wAgain">Build another</button>
+</div>
+<div class="signoff">Happy building. Let's start the fun! ♥ Kim</div>
+</div>
+<!-- HOUSE -->
+<div class="step" data-step="1" data-proj="house">
+<div class="step-label">Step 2 of 7</div>
+<h2>Pick your <em>house</em></h2>
+<p class="sub">Every great gingerbread house starts with a plan. Which one are we building?</p>
+<div class="list" id="styleOpts"></div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next>Next: bake it →</button></div>
+</div>
+<div class="step" data-step="2" data-proj="house">
+<div class="step-label">Step 3 of 7</div>
+<h2>Bake the <em>gingerbread</em></h2>
+<p class="sub">Press and hold to bake. Let go when it's golden brown. Leave it in too long and, well, crispy.</p>
+<div class="meter"><div class="zone" style="left:80%;width:17%"></div><div class="fill" id="bakeFill"></div></div>
+<div class="meter-legend"><span>Raw dough</span><span>Golden brown ✦</span></div>
+<button class="btn hold" id="bakeBtn">Press &amp; hold to bake</button>
+<div class="status" id="bakeStatus"></div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next id="bakeNext" disabled>Next: icing →</button></div>
+</div>
+<div class="step" data-step="3" data-proj="house">
+<div class="step-label">Step 4 of 7</div>
+<h2>Pipe the <em>icing</em></h2>
+<p class="sub">Drag your finger or mouse back and forth across the house to pipe on the icing trim.</p>
+<div class="bar"><i id="iceBar"></i></div>
+<div class="status" id="iceStatus">Squeeze gently…</div>
+<div class="nav"><button class="btn-ghost" id="autoIce">Pipe it for me</button><button class="btn" data-next id="iceNext" disabled>Next: candy →</button></div>
+</div>
+<div class="step" data-step="4" data-proj="house">
+<div class="step-label">Step 5 of 7</div>
+<h2>Load up the <em>candy</em></h2>
+<p class="sub">This is the best part. Add as much as you want, or tap the house to stick a piece exactly where you like.</p>
+<div class="count"><b id="cCount">0</b><span id="cWord">pieces of candy</span></div>
+<div class="mbtns">
+<button class="btn-ghost" id="addGum">+ Gumdrop</button>
+<button class="btn-ghost" id="addMint">+ Peppermint</button>
+<button class="btn-ghost" id="addDots">+ Candy buttons</button>
+<button class="btn-ghost" id="addCHandful">+ A whole handful</button>
+<button class="btn-ghost" id="undoC">− Take one off</button>
+</div>
+<div class="mmsg" id="cMsg">Go on, it's all free.</div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next>Next: finishing touches →</button></div>
+</div>
+<div class="step" data-step="5" data-proj="house">
+<div class="step-label">Step 6 of 7</div>
+<h2>Finishing <em>touches</em></h2>
+<p class="sub">Pick as many as you like. This is a gingerbread house, not a minimalist loft.</p>
+<div class="chips" id="hxOpts"></div>
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" data-next>Next: make it yours →</button></div>
+</div>
+<div class="step" data-step="6" data-proj="house">
+<div class="step-label">Step 7 of 7</div>
+<h2>Name your <em>house</em></h2>
+<p class="sub">Every gingerbread house deserves a sign over the door.</p>
+<label class="lbl" for="hName">Name on the sign</label>
+<input class="name" id="hName" maxlength="14" placeholder="Your place" autocomplete="off">
+<div class="nav"><button class="btn-ghost" data-back>← Back</button><button class="btn" id="hServe">Light it up ✨</button></div>
+</div>
+<div class="step" data-step="7" data-proj="house">
+<div class="step-label">All done</div>
+<h2>Your house is <em>built</em></h2>
+<ul class="recipe" id="hRecipe"></ul>
+<div class="done-actions">
+<button class="btn big" id="biteBtn">Take a bite 🍪</button>
+<button class="btn-ghost" id="hLitBtn">Lights on / off 💡</button>
+<button class="btn-ghost" id="hSave">Save my house 📸</button>
+<button class="btn-ghost" id="hAgain">Build another</button>
+</div>
+<div class="signoff">Happy building. Let's start the fun! ♥ Kim</div>
+</div>
+</section>
+</div>
+<footer class="foot"></footer>
+</main>
+<script>
+(() => {
+'use strict';
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const SVGNS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs = {}, parent) => { const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const rand = (a, b) => a + Math.random() * (b - a);
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const f1 = n => n.toFixed(1);
+const TAU = Math.PI * 2, CX = 200, CY = 200, R = 120;
+/* ---------------- Data ---------------- */
+const GREENS = {
+fir:   { name: 'Fraser Fir', desc: 'Classic deep green, full and fragrant', type: 'needle', c: ['#173d24', '#25573a', '#37744a'], stem: '#3b2a1a' },
+frost: { name: 'Frosted Pine', desc: 'Blue-green needles with icy white tips', type: 'needle', c: ['#2c4f4a', '#4b7670', '#6e9a92'], tip: '#eef6f4', stem: '#3b2a1a' },
+euc:   { name: 'Eucalyptus & Cedar', desc: 'Soft silver-green and smells amazing', type: 'leaf', c: ['#5f8a78', '#86a898', '#a9c2b5'], lr: [6, 5], stem: '#5a4a3a' },
+box:   { name: 'Boxwood', desc: 'Tiny glossy leaves, very farmhouse', type: 'leaf', c: ['#2b5222', '#3f6e2e', '#5b8c3c'], lr: [5.5, 2.6], stem: '#3b2a1a' },
+};
+const LIGHTS = {
+warm:   { name: 'Warm white', cols: ['#ffe9b0', '#fff4d6'] },
+multi:  { name: 'Multicolor', cols: ['#E04A60', '#ffd166', '#4cc38a', '#5aa9f0', '#f5f5f5'] },
+garnet: { name: 'Garnet & gold', cols: ['#E04A60', '#f0d68a'] },
+icy:    { name: 'Icy blue', cols: ['#bfe3ff', '#eaf6ff'] },
+};
+const BOWS = {
+garnet: { name: 'Garnet velvet', a: '#9E1F3A', b: '#4A0B16', hi: '#E04A60', sw: 'linear-gradient(135deg,#5C0D1C,#C52A48,#701426)' },
+silver: { name: 'Silver satin', a: '#C9C9CE', b: '#626168', hi: '#ffffff', sw: 'linear-gradient(135deg,#626168,#F3F2F4,#74737A)' },
+gold:   { name: 'Gold ribbon', a: '#c49a3c', b: '#6e5018', hi: '#f3dc9a', sw: 'linear-gradient(135deg,#7a5a1c,#f3dc9a,#a8812e)' },
+plaid:  { name: 'Buffalo plaid', a: 'url(#p-plaid)', b: '#2a070d', hi: '#E04A60', sw: 'repeating-linear-gradient(0deg,#B52240 0 8px,#4a0d18 8px 16px)' },
+};
+const W_EXTRAS = [{ id: 'snow', name: 'Snow dusting' }, { id: 'orange', name: 'Dried orange slices' }, { id: 'cinnamon', name: 'Cinnamon bundle' }, { id: 'bells', name: 'Jingle bells' }, { id: 'canes', name: 'Mini candy canes' }, { id: 'gold', name: 'Gold sparkle dust' }];
+const ORN_COLS = ['#C52A48', '#d4b870', '#C9C9CE', '#9E1F3A', '#F3F2F4'];
+const STYLES = {
+cottage: { name: 'Cozy Cottage', desc: 'Wide and welcoming, room for lots of candy', L: 110, R: 290, T: 230, P: 140, ov: 18, wins: [[126, 262, 36, 36], [238, 262, 36, 36]], round: null, signY: 206 },
+chalet:  { name: 'Alpine Chalet', desc: 'A steep roof made for snow and gumdrops', L: 125, R: 275, T: 262, P: 104, ov: 24, wins: [[138, 290, 30, 34], [232, 290, 30, 34]], round: [200, 172, 15], signY: 228 },
+town:    { name: 'Tall Townhouse', desc: 'Two whole stories of gingerbread charm', L: 130, R: 270, T: 175, P: 108, ov: 16, wins: [[146, 194, 30, 38], [224, 194, 30, 38], [142, 300, 28, 36], [230, 300, 28, 36]], round: [200, 152, 10], signY: 268 },
+};
+const H_EXTRAS = [{ id: 'snow', name: 'Snow on the roof' }, { id: 'glow', name: 'Glowing windows' }, { id: 'smoke', name: 'Chimney smoke' }, { id: 'canes', name: 'Candy cane posts' }, { id: 'path', name: 'Gumdrop path' }, { id: 'man', name: 'Gingerbread buddy' }, { id: 'trees', name: 'Snowy trees' }, { id: 'gold', name: 'Gold sparkle dust' }];
+const CANDY_COLS = ['#C52A48', '#4cc38a', '#ffd166', '#5aa9f0', '#f5f5f5', '#b65de0'];
+const state = { step: 0, proj: 'wreath' };
+const W = { green: 'fir', cov: 0, lightsCol: 'warm', lights: 0, orns: [], bow: 'garnet', bowPos: 'top', extras: new Set(), name: '', lit: true };
+const H = { style: 'cottage', bake: 0, icing: 0, candies: [], extras: new Set(), name: '', glow: false, bites: 0 };
+let lightTotal = 0, iceTotal = 0, goldenRang = false;
+/* ---------------- Audio ---------------- */
+let ctx = null, master, musicBus, sfxBus, fireBus, reverb, musicOn = true, fireOn = true;
+function initAudio() {
+if (ctx) return;
+const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+ctx = new AC();
+master = ctx.createGain(); master.gain.value = .9; master.connect(ctx.destination);
+const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 3; comp.connect(master);
+reverb = ctx.createConvolver(); reverb.buffer = impulse(2.8, 2.2);
+const wet = ctx.createGain(); wet.gain.value = .32; reverb.connect(wet); wet.connect(comp);
+musicBus = ctx.createGain(); musicBus.gain.value = .55; musicBus.connect(comp); musicBus.connect(reverb);
+sfxBus = ctx.createGain(); sfxBus.gain.value = .9; sfxBus.connect(comp);
+const sv = ctx.createGain(); sv.gain.value = .15; sfxBus.connect(sv); sv.connect(reverb);
+fireBus = ctx.createGain(); fireBus.gain.value = .55; fireBus.connect(comp);
+}
+function impulse(sec, decay) { const len = ctx.sampleRate * sec, b = ctx.createBuffer(2, len, ctx.sampleRate); for (let c = 0; c < 2; c++) { const d = b.getChannelData(c); for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, decay); } return b; }
+let noiseBuf = null;
+function noise() { if (!noiseBuf) { const len = ctx.sampleRate * 2; noiseBuf = ctx.createBuffer(1, len, ctx.sampleRate); const d = noiseBuf.getChannelData(0); for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1; } const s = ctx.createBufferSource(); s.buffer = noiseBuf; return s; }
+const NOTE = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
+function freq(n, tr = 0) { const m = /^([A-G])([#b]?)(\d)$/.exec(n); const midi = 12 * (+m[3] + 1) + NOTE[m[1]] + (m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0) + tr; return 440 * Math.pow(2, (midi - 69) / 12); }
+const CHORDS = { C: ['C3', 'E3', 'G3'], F: ['F3', 'A3', 'C4'], G: ['G3', 'B3', 'D4'], Am: ['A3', 'C4', 'E4'], Dm: ['D3', 'F3', 'A3'], D: ['D3', 'F#3', 'A3'] };
+// Public-domain traditional carols, arranged as a music-box duet
+const SONGS = [
+{ title: 'Deck the Halls', bpm: 124, bar: 4, pickup: 0,
+mel: 'G5:1.5 F5:.5 E5:1 D5:1 C5:1 D5:1 E5:1 C5:1 D5:.5 E5:.5 F5:.5 D5:.5 E5:1.5 D5:.5 C5:1 B4:1 C5:2 G5:1.5 F5:.5 E5:1 D5:1 C5:1 D5:1 E5:1 C5:1 D5:.5 E5:.5 F5:.5 D5:.5 E5:1.5 D5:.5 C5:1 B4:1 C5:2 ' +
+'D5:1.5 E5:.5 F5:1 D5:1 E5:1.5 F5:.5 G5:1 D5:1 E5:.5 F#5:.5 G5:1 A5:.5 B5:.5 C6:1 B5:1 A5:1 G5:2 G5:1.5 F5:.5 E5:1 D5:1 C5:1 D5:1 E5:1 C5:1 A5:.5 A5:.5 A5:.5 A5:.5 G5:1.5 F5:.5 E5:1 D5:1 C5:2',
+chords: 'C C G C C C G C G C G G C C F C' },
+{ title: 'Jingle Bells', bpm: 138, bar: 4, pickup: 0, bells: true,
+mel: 'G4:1 E5:1 D5:1 C5:1 G4:3 G4:.5 G4:.5 G4:1 E5:1 D5:1 C5:1 A4:4 A4:1 F5:1 E5:1 D5:1 B4:4 G5:1 G5:1 F5:1 D5:1 E5:4 G4:1 E5:1 D5:1 C5:1 G4:4 G4:1 E5:1 D5:1 C5:1 A4:3 A4:1 A4:1 F5:1 E5:1 D5:1 G5:1 G5:1 G5:1 G5:1 A5:1 G5:1 F5:1 D5:1 C5:4 ' +
+'E5:1 E5:1 E5:2 E5:1 E5:1 E5:2 E5:1 G5:1 C5:1.5 D5:.5 E5:4 F5:1 F5:1 F5:1.5 F5:.5 F5:1 E5:1 E5:1 E5:.5 E5:.5 E5:1 D5:1 D5:1 E5:1 D5:2 G5:2 E5:1 E5:1 E5:2 E5:1 E5:1 E5:2 E5:1 G5:1 C5:1.5 D5:.5 E5:4 F5:1 F5:1 F5:1.5 F5:.5 F5:1 E5:1 E5:1 E5:.5 E5:.5 G5:1 G5:1 F5:1 D5:1 C5:4',
+chords: 'C C C F Dm G G C C C C F Dm G G C C C C C F C G G C C C C F C G C' },
+{ title: 'Silent Night', bpm: 92, bar: 3, pickup: 0, tr: 12, soft: true,
+mel: 'G4:1.5 A4:.5 G4:1 E4:3 G4:1.5 A4:.5 G4:1 E4:3 D5:3 B4:3 C5:3 G4:3 A4:3 C5:1.5 B4:.5 A4:1 G4:1.5 A4:.5 G4:1 E4:3 A4:3 C5:1.5 B4:.5 A4:1 G4:1.5 A4:.5 G4:1 E4:3 D5:3 F5:1.5 D5:.5 B4:1 C5:3 E5:3 C5:1 G4:1 E4:1 G4:1.5 F4:.5 D4:1 C4:6',
+chords: 'C C C C G G C C F F C C F F C C G G C C C G C C' },
+{ title: 'We Wish You a Merry Christmas', bpm: 150, bar: 3, pickup: 1, bells: true,
+mel: 'G4:1 C5:1 C5:.5 D5:.5 C5:.5 B4:.5 A4:1 A4:1 A4:1 D5:1 D5:.5 E5:.5 D5:.5 C5:.5 B4:1 G4:1 G4:1 E5:1 E5:.5 F5:.5 E5:.5 D5:.5 C5:1 A4:1 G4:.5 G4:.5 A4:1 D5:1 B4:1 C5:2 G4:1 C5:1 C5:1 C5:1 B4:2 B4:1 C5:1 B4:1 A4:1 G4:2 D5:1 E5:1 D5:1 C5:1 G5:1 G4:1 G4:.5 G4:.5 A4:1 D5:1 B4:1 C5:3',
+chords: 'C F D G Am F G C C G Am G C C G C' },
+];
+let songIdx = 0, songEvents = [], evPtr = 0, songStart = 0, songEnd = 0, schedTimer = null;
+function buildSong(song) {
+const spb = 60 / song.bpm, ev = []; let t = 0;
+song.mel.trim().split(/\s+/).forEach(tok => { const [n, d] = tok.split(':'); const dur = parseFloat(d); ev.push({ t: t * spb, type: 'mel', f: freq(n, song.tr || 0), dur: dur * spb }); t += dur; });
+const total = t;
+song.chords.trim().split(/\s+/).forEach((c, i) => {
+const bt = song.pickup + i * song.bar; if (bt >= total) return;
+ev.push({ t: bt * spb, type: 'chord', fs: CHORDS[c].map(n => freq(n)), root: freq(CHORDS[c][0], -12), dur: song.bar * spb });
+if (song.bar === 4) ev.push({ t: (bt + 2) * spb, type: 'bass', f: freq(CHORDS[c][2], -12), dur: 2 * spb });
+});
+if (song.bells) for (let b = 0; b < total; b += .5) ev.push({ t: b * spb, type: 'bell', acc: b % 1 === 0 });
+ev.sort((a, b) => a.t - b.t);
+return { ev, len: total * spb };
+}
+function startSong(i, at) { songIdx = (i + SONGS.length) % SONGS.length; const s = buildSong(SONGS[songIdx]); songEvents = s.ev; evPtr = 0; songStart = at; songEnd = at + s.len; $('#now').innerHTML = '♪ <b>' + SONGS[songIdx].title + '</b>'; }
+function scheduler() {
+if (!ctx || !musicOn) return;
+const ahead = ctx.currentTime + .25;
+while (evPtr < songEvents.length && songStart + songEvents[evPtr].t < ahead) { playEvent(songEvents[evPtr], songStart + songEvents[evPtr].t); evPtr++; }
+if (evPtr >= songEvents.length && ctx.currentTime > songEnd - .2) startSong(songIdx + 1, songEnd + 2.2);
+}
+function playEvent(e, t) {
+const soft = SONGS[songIdx].soft;
+if (e.type === 'mel') celesta(e.f, t, e.dur, soft ? .17 : .2);
+else if (e.type === 'chord') { pad(e.fs, t, e.dur, soft ? .05 : .04); bass(e.root, t, Math.min(e.dur, 2.2)); }
+else if (e.type === 'bass') bass(e.f, t, e.dur);
+else if (e.type === 'bell') sleigh(t, e.acc);
+}
+function celesta(f, t, dur, vol) {
+const tail = Math.min(dur * 1.5 + .6, 2.6);
+[[1, vol, 'sine'], [2, vol * .35, 'sine'], [3.01, vol * .08, 'triangle'], [4.2, vol * .04, 'sine']].forEach(([m, v, type], i) => {
+const o = ctx.createOscillator(), g = ctx.createGain(); o.type = type; o.frequency.value = f * m;
+g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + .006); g.gain.exponentialRampToValueAtTime(.0001, t + tail / (1 + i * .8));
+o.connect(g); g.connect(musicBus); o.start(t); o.stop(t + tail + .1);
+});
+}
+function pad(fs, t, dur, vol) {
+const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1100; lp.connect(musicBus);
+fs.forEach(f => [-4, 4].forEach(det => {
+const o = ctx.createOscillator(), g = ctx.createGain(); o.type = 'triangle'; o.frequency.value = f; o.detune.value = det;
+g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol / 2, t + .35); g.gain.setValueAtTime(vol / 2, t + dur - .15); g.gain.linearRampToValueAtTime(0, t + dur + .45);
+o.connect(g); g.connect(lp); o.start(t); o.stop(t + dur + .5);
+}));
+}
+function bass(f, t, dur) { const o = ctx.createOscillator(), g = ctx.createGain(); o.type = 'sine'; o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.16, t + .02); g.gain.exponentialRampToValueAtTime(.001, t + dur); o.connect(g); g.connect(musicBus); o.start(t); o.stop(t + dur + .05); }
+function sleigh(t, acc, bus) { const n = noise(), hp = ctx.createBiquadFilter(), g = ctx.createGain(); hp.type = 'highpass'; hp.frequency.value = 7000; const v = acc ? .07 : .04; g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.0005, t + .09); n.connect(hp); hp.connect(g); g.connect(bus || musicBus); n.start(t, Math.random()); n.stop(t + .1); }
+function startMusic() { if (!ctx) return; if (!schedTimer) schedTimer = setInterval(scheduler, 30); startSong(songIdx, ctx.currentTime + .3); }
+function stopMusic() { musicBus.gain.cancelScheduledValues(ctx.currentTime); musicBus.gain.setTargetAtTime(0, ctx.currentTime, .15); }
+let fireNodes = null, crackleTimer = null;
+function startFire() {
+if (!ctx || fireNodes) return;
+const n = noise(); n.loop = true; const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 320; const g = ctx.createGain(); g.gain.value = .22;
+n.connect(lp); lp.connect(g); g.connect(fireBus); n.start(); fireNodes = { n, g };
+const crackle = () => {
+if (!fireNodes) return;
+const t = ctx.currentTime, k = ctx.createBiquadFilter(), cg = ctx.createGain(), s = noise();
+k.type = 'bandpass'; k.frequency.value = rand(1200, 4200); k.Q.value = rand(1, 5);
+cg.gain.setValueAtTime(rand(.08, .45), t); cg.gain.exponentialRampToValueAtTime(.0005, t + rand(.01, .06));
+s.connect(k); k.connect(cg); cg.connect(fireBus); s.start(t, Math.random()); s.stop(t + .08);
+crackleTimer = setTimeout(crackle, Math.random() < .2 ? rand(20, 70) : rand(90, 650));
+};
+crackle();
+}
+function stopFire() { if (!fireNodes) return; fireNodes.g.gain.setTargetAtTime(0, ctx.currentTime, .2); const n = fireNodes.n; setTimeout(() => n.stop(), 900); fireNodes = null; clearTimeout(crackleTimer); }
+/* sound effects */
+function plop(big) { if (!ctx) return; const t = ctx.currentTime, o = ctx.createOscillator(), g = ctx.createGain(); o.type = 'sine'; o.frequency.setValueAtTime(big ? 380 : 620, t); o.frequency.exponentialRampToValueAtTime(big ? 110 : 190, t + .13); g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(big ? .4 : .3, t + .008); g.gain.exponentialRampToValueAtTime(.0005, t + .2); o.connect(g); g.connect(sfxBus); o.start(t); o.stop(t + .25); }
+function celestaSfx(f, t, v = .12) { const o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + .005); g.gain.exponentialRampToValueAtTime(.0005, t + 1.4); o.connect(g); g.connect(sfxBus); o.start(t); o.stop(t + 1.5); }
+function chime() { if (!ctx) return; const t = ctx.currentTime; ['C6', 'E6', 'G6', 'C7', 'E7'].forEach((n, i) => celestaSfx(freq(n), t + i * .09)); }
+function pop() { if (!ctx) return; celestaSfx(rand(1200, 1700), ctx.currentTime); }
+function tink() { if (!ctx) return; const t = ctx.currentTime; [2637, 3951].forEach((f, i) => { const o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.value = f * rand(.98, 1.03); g.gain.setValueAtTime(.08 / (i + 1), t); g.gain.exponentialRampToValueAtTime(.0003, t + .35); o.connect(g); g.connect(sfxBus); o.start(t); o.stop(t + .4); }); }
+function ding() { if (!ctx) return; const t = ctx.currentTime; celestaSfx(freq('A6'), t, .22); celestaSfx(freq('E7'), t + .02, .1); }
+function swish(dur = .35, from = 600, to = 2400, vol = .25) { if (!ctx) return; const t = ctx.currentTime, n = noise(), bp = ctx.createBiquadFilter(), g = ctx.createGain(); bp.type = 'bandpass'; bp.Q.value = 1.2; bp.frequency.setValueAtTime(from, t); bp.frequency.exponentialRampToValueAtTime(to, t + dur); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + dur * .3); g.gain.linearRampToValueAtTime(0, t + dur); n.connect(bp); bp.connect(g); g.connect(sfxBus); n.start(t, Math.random()); n.stop(t + dur + .05); }
+function bubble(t, f, dur, vol) { const o = ctx.createOscillator(), g = ctx.createGain(); o.type = 'sine'; o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(f * rand(1.6, 2.5), t + dur); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .003); g.gain.exponentialRampToValueAtTime(.0005, t + dur); o.connect(g); g.connect(sfxBus); o.start(t); o.stop(t + dur + .02); }
+function squish() { if (!ctx) return; const t = ctx.currentTime; bubble(t, rand(160, 240), .08, .12); }
+function jingle() { if (!ctx) return; const t0 = ctx.currentTime; for (let i = 0; i < 14; i++) { const t = t0 + i * .07 + rand(0, .04); sleigh(t, true, sfxBus); [3200, 4700].forEach(f => { const o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.value = f * rand(.96, 1.05); g.gain.setValueAtTime(.05, t); g.gain.exponentialRampToValueAtTime(.0003, t + .25); o.connect(g); g.connect(sfxBus); o.start(t); o.stop(t + .3); }); } }
+function crunch() { if (!ctx) return; const t0 = ctx.currentTime; for (let i = 0; i < 4; i++) { const t = t0 + i * .07, n = noise(), bp = ctx.createBiquadFilter(), g = ctx.createGain(); bp.type = 'bandpass'; bp.frequency.value = rand(1800, 3600); bp.Q.value = .8; g.gain.setValueAtTime(.4, t); g.gain.exponentialRampToValueAtTime(.001, t + .06); n.connect(bp); bp.connect(g); g.connect(sfxBus); n.start(t, Math.random()); n.stop(t + .08); } const o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.setValueAtTime(140, t0); o.frequency.exponentialRampToValueAtTime(60, t0 + .1); g.gain.setValueAtTime(.3, t0); g.gain.exponentialRampToValueAtTime(.001, t0 + .15); o.connect(g); g.connect(sfxBus); o.start(t0); o.stop(t0 + .2); }
+let loopNode = null;
+function loopStart(kind) {
+if (!ctx || loopNode) return;
+const t = ctx.currentTime, n = noise(); n.loop = true; const g = ctx.createGain(); g.gain.setValueAtTime(0, t);
+const f = ctx.createBiquadFilter(); let lfo = null, hum = null;
+if (kind === 'rustle') { f.type = 'bandpass'; f.frequency.value = 2600; f.Q.value = .7; lfo = ctx.createOscillator(); const lg = ctx.createGain(); lfo.frequency.value = 9; lg.gain.value = .08; lfo.connect(lg); lg.connect(g.gain); g.gain.linearRampToValueAtTime(.14, t + .1); lfo.start(t); }
+else { f.type = 'lowpass'; f.frequency.value = 260; g.gain.linearRampToValueAtTime(.3, t + .2); hum = ctx.createOscillator(); const hg = ctx.createGain(); hum.frequency.value = 58; hg.gain.value = .07; hum.connect(hg); hg.connect(sfxBus); hum.start(t); }
+n.connect(f); f.connect(g); g.connect(sfxBus); n.start(t);
+loopNode = { n, g, lfo, hum };
+}
+function loopStop() { if (!loopNode) return; const p = loopNode, t = ctx.currentTime; p.g.gain.cancelScheduledValues(t); p.g.gain.setTargetAtTime(0, t, .06); setTimeout(() => { p.n.stop(); if (p.lfo) p.lfo.stop(); if (p.hum) p.hum.stop(); }, 400); loopNode = null; }
+/* ---------------- Shared helpers ---------------- */
+let toastT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2300); }
+function floatText(txt) { const f = document.createElement('div'); f.className = 'float'; f.textContent = txt; const st = $('#stage'); f.style.left = (st.clientWidth / 2 - 50 + rand(-30, 30)) + 'px'; f.style.top = (st.clientHeight * .16) + 'px'; st.appendChild(f); setTimeout(() => f.remove(), 1700); }
+const art = $('#art');
+function svgPoint(evt) { const p = art.createSVGPoint(); p.x = evt.clientX; p.y = evt.clientY; return p.matrixTransform(art.getScreenCTM().inverse()); }
+function ellipsePath(cx, cy, rx, ry, deg) { const r = deg * Math.PI / 180, dx = rx * Math.cos(r), dy = rx * Math.sin(r); return `M${f1(cx - dx)} ${f1(cy - dy)}A${rx} ${ry} ${deg} 1 0 ${f1(cx + dx)} ${f1(cy + dy)}A${rx} ${ry} ${deg} 1 0 ${f1(cx - dx)} ${f1(cy - dy)}Z`; }
+function escapeHtml(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+function markSel(container, id) { container.querySelectorAll('[data-id]').forEach(b => b.classList.toggle('sel', b.dataset.id === id)); }
+function dropIn(o, rot, onLand) {
+const y0 = -40 - rand(0, 30), t0 = performance.now(), dur = 480;
+const step = now => {
+const k = Math.min(1, (now - t0) / dur), e = k * k;
+o.node.setAttribute('transform', `translate(${f1(o.x)} ${f1(y0 + (o.y - y0) * e)})`);
+if (k < 1) requestAnimationFrame(step);
+else { o.inner.animate([{ transform: `rotate(${rot}deg) scale(1.2,.75)` }, { transform: `rotate(${rot}deg) scale(.95,1.08)` }, { transform: `rotate(${rot}deg) scale(1,1)` }], { duration: 380, easing: 'ease-out' }); if (onLand) onLand(); }
+};
+requestAnimationFrame(step);
+}
+function chipSet(container, list, set, onChange) {
+list.forEach(t => {
+const b = document.createElement('button'); b.className = 'chip'; b.dataset.id = t.id; b.innerHTML = `<span class="chk">✓</span>${t.name}`;
+b.onclick = () => { if (set.has(t.id)) set.delete(t.id); else { set.add(t.id); swish(.25, 1500, 4000, .12); setTimeout(pop, 120); } b.classList.toggle('sel', set.has(t.id)); onChange(t.id); };
+container.appendChild(b);
+});
+}
+function countMsg(msgs, n) { let m = msgs[0][1]; msgs.forEach(([k, t]) => { if (n >= k) m = t; }); return m; }
+/* ================= WREATH ================= */
+const N_SPRIG = 230;
+const SPRIGS = Array.from({ length: N_SPRIG }, (_, i) => ({ f: i / N_SPRIG, dr: rand(-22, 22), rot: rand(-45, 45), s: rand(.85, 1.3), k: Math.floor(Math.random() * 3) }));
+const SNOWS = Array.from({ length: 80 }, () => ({ f: Math.random(), dr: rand(-20, 18), s: rand(1.6, 3.4) }));
+const GOLDS = Array.from({ length: 46 }, () => ({ f: Math.random(), dr: rand(-26, 26), s: Math.random() }));
+const LPTS = Array.from({ length: 401 }, (_, i) => { const t = i / 400, a = t * 2 * TAU - Math.PI / 2, r = R + 17 * Math.sin(t * TAU * 7); return [CX + Math.cos(a) * r, CY + Math.sin(a) * r]; });
+const NB = 46;
+const ang = f => f * TAU - Math.PI / 2;
+const ringPt = (f, dr = 0) => { const a = ang(f), r = R + dr; return [CX + Math.cos(a) * r, CY + Math.sin(a) * r]; };
+function buildBase() {
+const g = $('#wBase');
+el('circle', { cx: CX, cy: CY, r: R, fill: 'none', stroke: '#2e1d11', 'stroke-width': 38 }, g);
+el('circle', { cx: CX, cy: CY, r: R, fill: 'none', stroke: '#4a3020', 'stroke-width': 30 }, g);
+for (let i = 0; i < 26; i++) { const a = rand(0, TAU), l = rand(.4, 1), r = R + rand(-13, 13); el('path', { d: `M${f1(CX + Math.cos(a) * r)} ${f1(CY + Math.sin(a) * r)}A${f1(r)} ${f1(r)} 0 0 1 ${f1(CX + Math.cos(a + l) * r)} ${f1(CY + Math.sin(a + l) * r)}`, fill: 'none', stroke: i % 2 ? '#6b4a30' : '#5a3b24', 'stroke-width': rand(1.5, 3), 'stroke-linecap': 'round' }, g); }
+}
+function sprigShape(G) {
+if (G.type === 'needle') { let n = '', tips = ''; for (let t = -13; t <= 13; t += 3) { n += `M${t} 0L${t + 4} -6.5M${t} 0L${t + 4} 6.5`; tips += `M${t + 3.2} -5.2L${t + 4} -6.5M${t + 3.2} 5.2L${t + 4} 6.5`; } return { stem: 'M-15 0L16 0', main: n, tips }; }
+let lf = ''; const [rx, ry] = G.lr;
+[[-11, -1], [-5, 1], [1, -1], [7, 1], [14, 0]].forEach(([t, side]) => { lf += ellipsePath(t + (side ? 0 : 2), side * ry * 1.25, rx, ry, side * 35); });
+return { stem: 'M-15 0L13 0', main: lf };
+}
+function buildSprigs() {
+const g = $('#sprigs'); g.innerHTML = '';
+const G = GREENS[W.green], P = sprigShape(G);
+SPRIGS.forEach(sp => {
+const a = ang(sp.f), r = R + sp.dr, x = CX + Math.cos(a) * r, y = CY + Math.sin(a) * r, deg = a * 57.2958 + 90 + sp.rot;
+const n = el('g', { transform: `translate(${f1(x)} ${f1(y)}) rotate(${f1(deg)}) scale(${sp.s.toFixed(2)})` }, g);
+el('path', { d: P.stem, stroke: G.stem, 'stroke-width': 1.6, fill: 'none', 'stroke-linecap': 'round' }, n);
+if (G.type === 'needle') { el('path', { d: P.main, stroke: G.c[sp.k], 'stroke-width': 1.8, fill: 'none', 'stroke-linecap': 'round' }, n); if (G.tip) el('path', { d: P.tips, stroke: G.tip, 'stroke-width': 1.9, fill: 'none', 'stroke-linecap': 'round' }, n); }
+else el('path', { d: P.main, fill: G.c[sp.k], stroke: 'rgba(0,0,0,.2)', 'stroke-width': .6 }, n);
+sp.node = n;
+});
+updateCoverage();
+}
+function updateCoverage() {
+const ghost = state.step <= 2;
+SPRIGS.forEach(sp => sp.node && sp.node.setAttribute('opacity', sp.f < W.cov ? 1 : ghost ? .16 : 0));
+renderWExtras();
+}
+function renderLights() {
+const g = $('#lightsL'); g.innerHTML = '';
+if (W.lights <= 0) return;
+const L = LIGHTS[W.lightsCol], upto = Math.round(W.lights * 400);
+let d = ''; for (let i = 0; i <= upto; i++) d += (i ? 'L' : 'M') + f1(LPTS[i][0]) + ' ' + f1(LPTS[i][1]);
+el('path', { d, fill: 'none', stroke: '#14201a', 'stroke-width': 1.8, opacity: .9 }, g);
+for (let b = 0; b < NB; b++) {
+const t = (b + .5) / NB; if (t > W.lights) break;
+const [x, y] = LPTS[Math.round(t * 400)], c = L.cols[b % L.cols.length];
+const a = { cx: f1(x), cy: f1(y), r: 3.9, fill: W.lit ? c : '#59585e' };
+if (W.lit) { a.filter = 'url(#f-glow)'; a.class = 'twk'; a.style = `animation-delay:${(b * .23 % 1.8).toFixed(2)}s`; }
+el('circle', a, g);
+}
+}
+function makeOrn(o) {
+const outer = el('g', {}), inner = el('g', { transform: `rotate(${o.rot})` }, outer);
+if (o.kind === 'bauble') {
+el('circle', { cx: 0, cy: -13, r: 2.2, fill: 'none', stroke: '#c49a3c', 'stroke-width': 1.2 }, inner);
+el('rect', { x: -3.2, y: -12, width: 6.4, height: 4, rx: 1, fill: '#c49a3c' }, inner);
+el('circle', { r: 9.5, fill: o.c, stroke: 'rgba(0,0,0,.25)', 'stroke-width': .8 }, inner);
+el('circle', { r: 9.5, fill: 'url(#g-bshade)' }, inner);
+el('ellipse', { cx: -3, cy: -3.5, rx: 2.6, ry: 1.6, fill: '#fff', opacity: .7 }, inner);
+} else if (o.kind === 'cone') {
+el('ellipse', { rx: 7.5, ry: 11, fill: '#6b4428', stroke: '#3e2716', 'stroke-width': 1 }, inner);
+let d = ''; for (let y = -7; y <= 8; y += 3.5) d += `M-6 ${y}q6 3.5 12 0`;
+el('path', { d, fill: 'none', stroke: '#3e2716', 'stroke-width': 1.1 }, inner);
+el('path', { d: 'M-2 -11 q2 -3 4 0', fill: 'none', stroke: '#2b5222', 'stroke-width': 2 }, inner);
+} else {
+el('path', { d: ellipsePath(-8, -4, 8, 3.6, -25) + ellipsePath(8, -4, 8, 3.6, 25), fill: '#1f5a2c', stroke: '#123a1b', 'stroke-width': .6 }, inner);
+[[-4, 2], [4, 2], [0, -2.5]].forEach(([x, y]) => { el('circle', { cx: x, cy: y, r: 4.3, fill: '#b3122e', stroke: '#6d0a1c', 'stroke-width': .6 }, inner); el('circle', { cx: x - 1.4, cy: y - 1.4, r: 1.2, fill: '#fff', opacity: .7 }, inner); });
+}
+o.node = outer; o.inner = inner; return outer;
+}
+function addOrn(kind, at, quiet) {
+if (W.orns.length >= 40) { toast('That wreath is officially fully decked ✨'); return; }
+let a, r;
+if (at) { a = Math.atan2(at.y - CY, at.x - CX); r = clamp(Math.hypot(at.x - CX, at.y - CY), R - 24, R + 24); }
+else { a = rand(0, TAU); r = R + rand(-20, 20); }
+const o = { kind, x: CX + Math.cos(a) * r, y: CY + Math.sin(a) * r, c: pick(ORN_COLS), rot: rand(-30, 30) };
+W.orns.push(o); $('#ornL').appendChild(makeOrn(o));
+dropIn(o, o.rot, () => { if (!quiet || Math.random() < .5) kind === 'bauble' ? tink() : plop(kind === 'cone'); });
+updateOrnUI();
+}
+const O_MSGS = [[0, 'Go on, deck it out.'], [1, 'A tasteful start.'], [5, 'Now it is getting festive.'], [10, 'Somebody loves a theme.'], [18, 'Can we still see the greenery?'], [28, 'Legendary. The neighbors will talk.'], [36, 'This wreath has entered its sparkle era.']];
+function updateOrnUI() { const n = W.orns.length; $('#oCount').textContent = n; $('#oWord').textContent = n === 1 ? 'ornament' : 'ornaments'; $('#oMsg').textContent = countMsg(O_MSGS, n); }
+function bowPoint() { return W.bowPos === 'top' ? [CX, CY - R - 2] : [CX, CY + R + 2]; }
+function renderWExtras() {
+const back = $('#wxBack'), front = $('#wxFront'), bells = $('#bellsL'); back.innerHTML = ''; front.innerHTML = ''; bells.innerHTML = '';
+const X = W.extras;
+if (X.has('snow')) SNOWS.forEach(s => { if (s.f >= W.cov) return; const [x, y] = ringPt(s.f, s.dr); el('ellipse', { cx: f1(x), cy: f1(y - 2), rx: s.s * 1.5, ry: s.s, fill: '#fbfbfd', opacity: .92 }, back); });
+if (X.has('orange')) [.13, .38, .63, .88].forEach(f => { const [x, y] = ringPt(f, 6); const g = el('g', { transform: `translate(${f1(x)} ${f1(y)})` }, back); el('circle', { r: 11.5, fill: '#d9701f' }, g); el('circle', { r: 9.5, fill: '#f2a24a' }, g); let d = ''; for (let i = 0; i < 8; i++) { const a = i * TAU / 8; d += `M0 0L${f1(Math.cos(a) * 9)} ${f1(Math.sin(a) * 9)}`; } el('path', { d, stroke: '#fde3b8', 'stroke-width': 1.2 }, g); el('circle', { r: 2, fill: '#fde3b8' }, g); });
+if (X.has('cinnamon')) { const [x, y] = ringPt(.62, -4); const g = el('g', { transform: `translate(${f1(x)} ${f1(y)}) rotate(-35)` }, back); [-6, 0, 6].forEach((dy, i) => { el('rect', { x: -22, y: dy - 3.5, width: 44, height: 7, rx: 3.5, fill: i === 1 ? '#8a4b24' : '#7a3f1d' }, g); el('line', { x1: -20, y1: dy - 1, x2: 20, y2: dy - 1, stroke: '#b06a3a', 'stroke-width': 1.4 }, g); }); el('rect', { x: -3, y: -11, width: 6, height: 22, rx: 1.5, fill: '#cdb48a' }, g); }
+if (X.has('canes')) [.05, .3, .55, .8].forEach((f, i) => { const [x, y] = ringPt(f, -10); const d = 'M0 12 L0 -6 Q0 -12 5 -12 Q10 -12 10 -7'; const g = el('g', { transform: `translate(${f1(x)} ${f1(y)}) rotate(${i * 50 - 20})` }, front); el('path', { d, fill: 'none', stroke: '#F6F5F7', 'stroke-width': 4.2, 'stroke-linecap': 'round' }, g); el('path', { d, fill: 'none', stroke: '#C52A48', 'stroke-width': 4.2, 'stroke-dasharray': '3 3.5' }, g); });
+if (X.has('gold')) GOLDS.forEach(s => { const [x, y] = ringPt(s.f, s.dr); el('circle', { cx: f1(x), cy: f1(y), r: .8 + s.s * 1.5, fill: s.s > .6 ? '#fff3cf' : '#d4b870', class: 'twk', style: `animation-delay:${(s.s * 1.8).toFixed(2)}s` }, front); });
+if (X.has('bells')) { const [bx, by] = bowPoint(); [[-30, 12], [30, 12], [0, 22]].forEach(([dx, dy]) => { const g = el('g', { transform: `translate(${bx + dx} ${by + dy})` }, bells); el('line', { x1: 0, y1: -12, x2: 0, y2: -4, stroke: BOWS[W.bow].b, 'stroke-width': 1.5 }, g); el('circle', { r: 7, fill: '#c49a3c', stroke: '#6e5018', 'stroke-width': .8 }, g); el('circle', { r: 7, fill: 'url(#g-bshade)' }, g); el('line', { x1: -4, y1: 2, x2: 4, y2: 2, stroke: '#4a360f', 'stroke-width': 1.4 }, g); el('circle', { cy: 3.5, r: 1.3, fill: '#4a360f' }, g); }); }
+}
+function renderBow() {
+const g = $('#bowL'), ban = $('#bannerL'); g.innerHTML = ''; ban.innerHTML = '';
+const B = BOWS[W.bow], [bx, by] = bowPoint();
+const bw = el('g', { transform: `translate(${bx} ${by}) scale(1.2)` }, g);
+const st = { fill: B.a, stroke: B.b, 'stroke-width': 1.4, 'stroke-linejoin': 'round' };
+el('path', Object.assign({ d: 'M-4 4 L-28 58 L-18 52 L-12 63 L4 8 Z' }, st), bw);
+el('path', Object.assign({ d: 'M4 4 L28 58 L18 52 L12 63 L-4 8 Z' }, st), bw);
+el('path', Object.assign({ d: 'M0 0 C-30 -30 -60 -10 -46 10 C-38 22 -14 12 0 0 Z' }, st), bw);
+el('path', Object.assign({ d: 'M0 0 C30 -30 60 -10 46 10 C38 22 14 12 0 0 Z' }, st), bw);
+el('path', { d: 'M-8 -4 C-22 -18 -40 -14 -40 -4 M8 -4 C22 -18 40 -14 40 -4', fill: 'none', stroke: B.hi, 'stroke-width': 2, opacity: .55, 'stroke-linecap': 'round' }, bw);
+el('path', { d: 'M-6 -2 C-18 6 -30 8 -38 6 M6 -2 C18 6 30 8 38 6', fill: 'none', stroke: '#000', 'stroke-width': 2, opacity: .18, 'stroke-linecap': 'round' }, bw);
+el('rect', Object.assign({ x: -8, y: -8, width: 16, height: 16, rx: 4 }, st), bw);
+el('rect', { x: -5, y: -6, width: 4, height: 11, rx: 2, fill: B.hi, opacity: .45 }, bw);
+// name banner
+if (W.name) {
+const top = W.bowPos !== 'top', a1 = top ? 210 : 150, a2 = top ? 330 : 30, sweep = top ? 1 : 0, rr = R + 2;
+const p = d => [CX + Math.cos(d * Math.PI / 180) * rr, CY + Math.sin(d * Math.PI / 180) * rr];
+const [x1, y1] = p(a1), [x2, y2] = p(a2), d = `M${f1(x1)} ${f1(y1)}A${rr} ${rr} 0 0 ${sweep} ${f1(x2)} ${f1(y2)}`;
+el('path', { d, fill: 'none', stroke: '#8a6a2a', 'stroke-width': 34, 'stroke-linecap': 'butt' }, ban);
+el('path', { d, fill: 'none', stroke: '#f7f0e2', 'stroke-width': 30, 'stroke-linecap': 'butt' }, ban);
+el('path', { id: 'banPath', d, fill: 'none' }, ban);
+const tx = el('text', { 'font-family': 'Fraunces, Georgia, serif', 'font-style': 'italic', 'font-weight': 700, 'font-size': W.name.length > 12 ? 18 : 21, fill: '#9E1F3A', dy: 7, 'text-anchor': 'middle' }, ban);
+const tp = el('textPath', { href: '#banPath', startOffset: '50%' }, tx); tp.setAttributeNS('http://www.w3.org/1999/xlink', 'xlink:href', '#banPath'); tp.textContent = W.name;
+}
+}
+function renderHanger() {
+const g = $('#hanger'); g.innerHTML = ''; if (state.step !== 7) return;
+const B = BOWS[W.bow];
+el('path', { d: `M186 ${CY - R - 10} L200 24 L214 ${CY - R - 10}`, fill: 'none', stroke: B.a === 'url(#p-plaid)' ? '#B52240' : B.a, 'stroke-width': 5, 'stroke-linejoin': 'round' }, g);
+el('circle', { cx: 200, cy: 22, r: 4.5, fill: '#C9C9CE', stroke: '#626168', 'stroke-width': 1 }, g);
+}
+function renderWreath() { updateCoverage(); renderLights(); renderBow(); renderHanger(); }
+/* wreath option UIs */
+const greenOpts = $('#greenOpts');
+Object.entries(GREENS).forEach(([id, G]) => {
+const b = document.createElement('button'); b.className = 'opt'; b.dataset.id = id;
+b.innerHTML = `<span class="sw" style="background:radial-gradient(circle at 40% 35%, ${G.c[2]}, ${G.c[0]})"></span><span>${G.name}<small>${G.desc}</small></span>`;
+b.onclick = () => { W.green = id; markSel(greenOpts, id); buildSprigs(); swish(.3, 1800, 3500, .1); };
+greenOpts.appendChild(b);
+});
+const lightOpts = $('#lightOpts');
+Object.entries(LIGHTS).forEach(([id, L]) => { const b = document.createElement('button'); b.className = 'chip'; b.dataset.id = id; b.textContent = L.name; b.onclick = () => { W.lightsCol = id; markSel(lightOpts, id); renderLights(); pop(); }; lightOpts.appendChild(b); });
+const bowOpts = $('#bowOpts');
+Object.entries(BOWS).forEach(([id, B]) => { const b = document.createElement('button'); b.className = 'opt'; b.dataset.id = id; b.innerHTML = `<span class="sw" style="background:${B.sw}"></span>${B.name}`; b.onclick = () => { W.bow = id; markSel(bowOpts, id); renderBow(); renderWExtras(); pop(); }; bowOpts.appendChild(b); });
+const bowPosOpts = $('#bowPosOpts');
+[['top', 'Top'], ['bottom', 'Bottom']].forEach(([id, n]) => { const b = document.createElement('button'); b.className = 'chip'; b.dataset.id = id; b.textContent = n; b.onclick = () => { W.bowPos = id; markSel(bowPosOpts, id); renderBow(); renderWExtras(); swish(.3, 900, 2400, .12); }; bowPosOpts.appendChild(b); });
+chipSet($('#wxOpts'), W_EXTRAS, W.extras, () => renderWExtras());
+markSel(greenOpts, W.green); markSel(lightOpts, W.lightsCol); markSel(bowOpts, W.bow); markSel(bowPosOpts, W.bowPos);
+/* ================= GINGERBREAD ================= */
+function geo() {
+const s = STYLES[H.style], cx = 200, hw = (s.R - s.L) / 2, eave = s.T + 12, th = 16, GY = 372;
+const rl = x => s.P + (eave - s.P) * Math.min(1, Math.abs(x - cx) / (hw + s.ov));
+const gable = x => s.P + th + (s.T - s.P - th) * Math.abs(x - cx) / hw;
+const x0 = cx + (hw + s.ov) * .42;
+return Object.assign({}, s, { cx, hw, eave, th, GY, rl, gable, lx: s.L - s.ov, rx: s.R + s.ov, chim: { x: x0, w: 26, top: rl(x0) - 30 } });
+}
+const DSTOPS = [[0, [236, 207, 160]], [.55, [214, 150, 84]], [.85, [183, 108, 52]], [1, [88, 46, 22]]];
+function doughRGB(b) { for (let i = 1; i < DSTOPS.length; i++) { if (b <= DSTOPS[i][0]) { const [a0, c0] = DSTOPS[i - 1], [a1, c1] = DSTOPS[i], k = (b - a0) / (a1 - a0); return c0.map((v, j) => v + (c1[j] - v) * k); } } return DSTOPS[3][1]; }
+function doughColors() { const c = doughRGB(H.bake), m = (k) => `rgb(${c.map(v => Math.round(v * k)).join(',')})`; return { dough: m(1), roof: m(.86), door: m(.62), chim: m(.8) }; }
+function setDough() { const c = doughColors(), hg = $('#houseG'); hg.style.setProperty('--dough', c.dough); hg.style.setProperty('--roof', c.roof); hg.style.setProperty('--door', c.door); hg.style.setProperty('--chim', c.chim); }
+function scallop(x1, y1, x2, y2, n) {
+let d = `M${f1(x1)} ${f1(y1)}`; const dx = (x2 - x1) / n, dy = (y2 - y1) / n, len = Math.hypot(dx, dy); let nx = -dy / len, ny = dx / len; if (ny < 0) { nx = -nx; ny = -ny; }
+for (let i = 0; i < n; i++) { const ax = x1 + dx * i, ay = y1 + dy * i; d += `Q${f1(ax + dx / 2 + nx * 7)} ${f1(ay + dy / 2 + ny * 7)} ${f1(ax + dx)} ${f1(ay + dy)}`; }
+return d;
+}
+function wave(x1, x2, y, amp) { let d = `M${x1} ${y}`, up = true; for (let x = x1; x < x2; x += 10) { d += `Q${x + 5} ${y + (up ? -amp : amp)} ${Math.min(x + 10, x2)} ${y}`; up = !up; } return d; }
+let icingNodes = [];
+function renderHouse() {
+const g = geo(), sh = $('#houseShell'); sh.innerHTML = '';
+const D = n => ({ style: `fill:var(--${n})` });
+const { cx, lx, rx, chim } = g;
+el('rect', Object.assign({ x: chim.x, y: chim.top, width: chim.w, height: g.rl(chim.x + chim.w) + 22 - chim.top }, D('chim')), sh);
+el('rect', Object.assign({ x: chim.x - 4, y: chim.top - 7, width: chim.w + 8, height: 9, rx: 2 }, D('roof')), sh);
+el('rect', Object.assign({ x: g.L, y: g.T, width: g.R - g.L, height: g.GY - g.T }, D('dough')), sh);
+el('polygon', Object.assign({ points: `${g.L},${g.T + 1} ${cx},${g.P + g.th} ${g.R},${g.T + 1}` }, D('dough')), sh);
+el('rect', { x: g.R - 16, y: g.T, width: 16, height: g.GY - g.T, fill: '#000', opacity: .1 }, sh);
+el('polygon', Object.assign({ points: `${lx},${g.eave} ${cx},${g.P} ${cx},${g.P + g.th} ${lx + 2},${g.eave + g.th}` }, D('roof')), sh);
+el('polygon', Object.assign({ points: `${rx},${g.eave} ${cx},${g.P} ${cx},${g.P + g.th} ${rx - 2},${g.eave + g.th}` }, D('roof')), sh);
+el('polygon', { points: `${rx},${g.eave} ${cx},${g.P} ${cx},${g.P + g.th} ${rx - 2},${g.eave + g.th}`, fill: '#000', opacity: .12 }, sh);
+const winFill = H.glow ? '#ffd77a' : '#33200f';
+g.wins.forEach(([x, y, w, h]) => { if (H.glow) el('rect', { x: x - 7, y: y - 7, width: w + 14, height: h + 14, rx: 8, fill: '#ffc861', opacity: .55, filter: 'url(#f-blur)' }, sh); el('rect', { x, y, width: w, height: h, rx: 3, fill: winFill }, sh); });
+if (g.round) { const [rcx, rcy, rr] = g.round; if (H.glow) el('circle', { cx: rcx, cy: rcy, r: rr + 6, fill: '#ffc861', opacity: .55, filter: 'url(#f-blur)' }, sh); el('circle', { cx: rcx, cy: rcy, r: rr, fill: winFill }, sh); }
+const dx1 = cx - 22, dx2 = cx + 22, dt = 306;
+el('path', Object.assign({ d: `M${dx1} ${g.GY}L${dx1} ${dt + 22}A22 22 0 0 1 ${dx2} ${dt + 22}L${dx2} ${g.GY}Z` }, D('door')), sh);
+el('circle', { cx: dx2 - 8, cy: 342, r: 3, fill: '#d4b870' }, sh);
+// icing
+const I = [`M${lx} ${g.eave}L${cx} ${g.P}L${rx} ${g.eave}`, scallop(lx + 2, g.eave + g.th, cx, g.P + g.th, 9), scallop(cx, g.P + g.th, rx - 2, g.eave + g.th, 9)];
+g.wins.forEach(([x, y, w, h]) => I.push(`M${x} ${y}h${w}v${h}h${-w}ZM${x + w / 2} ${y}v${h}M${x} ${y + h / 2}h${w}`));
+if (g.round) { const [rcx, rcy, rr] = g.round; I.push(`M${rcx - rr} ${rcy}A${rr} ${rr} 0 1 1 ${rcx + rr} ${rcy}A${rr} ${rr} 0 1 1 ${rcx - rr} ${rcy}ZM${rcx - rr} ${rcy}h${rr * 2}M${rcx} ${rcy - rr}v${rr * 2}`); }
+I.push(`M${dx1 - 3} ${g.GY}L${dx1 - 3} ${dt + 22}A25 25 0 0 1 ${dx2 + 3} ${dt + 22}L${dx2 + 3} ${g.GY}`);
+I.push(`M${g.L + 3} ${g.T + 6}V${g.GY - 2}`, `M${g.R - 3} ${g.T + 6}V${g.GY - 2}`);
+if (H.style === 'town') I.push(wave(g.L, g.R, 250, 4));
+I.push(wave(g.L, g.R, g.GY - 4, 5), `M${chim.x - 4} ${chim.top - 7}h${chim.w + 8}`);
+icingNodes = I.map(d => el('path', { d, pathLength: 1, fill: 'none', stroke: '#fffaf3', 'stroke-width': 4.2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'stroke-dasharray': '1 1' }, sh));
+updateIcing();
+// sign
+if (H.name) {
+const w = clamp(H.name.length * 8.4 + 26, 70, 150);
+el('rect', { x: cx - w / 2, y: g.signY - 13, width: w, height: 26, rx: 6, fill: '#fbf3e6', stroke: '#fffaf3', 'stroke-width': 3 }, sh);
+el('rect', { x: cx - w / 2 + 3, y: g.signY - 10, width: w - 6, height: 20, rx: 4, fill: 'none', stroke: '#9E1F3A', 'stroke-width': .8, opacity: .5 }, sh);
+const t = el('text', { x: cx, y: g.signY + 5, 'text-anchor': 'middle', 'font-family': 'Fraunces, Georgia, serif', 'font-style': 'italic', 'font-weight': 700, 'font-size': 15, fill: '#9E1F3A' }, sh); t.textContent = H.name;
+}
+if (H.extras.has('snow')) {
+let top = '', bot = ''; const pts = [];
+for (let x = lx - 2, i = 0; x <= rx + 2; x += 6, i++) pts.push([x, i]);
+pts.forEach(([x]) => { top += `${f1(x)},${f1(g.rl(x) - 5)} `; });
+pts.slice().reverse().forEach(([x, i]) => { bot += `${f1(x)},${f1(g.rl(x) + 4 + ((i * 37) % 5 === 0 ? 8 : (i % 3 === 0 ? 4 : 1)))} `; });
+el('polygon', { points: top + bot, fill: '#fbfbfd', stroke: '#dfe6ee', 'stroke-width': 1 }, sh);
+el('rect', { x: chim.x - 5, y: chim.top - 12, width: chim.w + 10, height: 7, rx: 3.5, fill: '#fbfbfd' }, sh);
+}
+renderHExtras(); renderBites();
+}
+function updateIcing() { const n = icingNodes.length; icingNodes.forEach((p, i) => { const k = clamp(H.icing * n - i, 0, 1); p.style.strokeDashoffset = 1 - k; p.style.opacity = k > 0 ? 1 : 0; }); }
+function tree(g, x, h) { const by = 372; [[1, 0], [.78, .32], [.55, .6]].forEach(([w, o]) => { const y0 = by - h * o, half = h * .36 * w; el('polygon', { points: `${x - half},${y0 - 4} ${x},${y0 - h * .5} ${x + half},${y0 - 4}`, fill: '#244a33' }, g); el('path', { d: `M${x - half * .55} ${y0 - h * .27}L${x} ${y0 - h * .5}L${x + half * .55} ${y0 - h * .27}`, fill: 'none', stroke: '#fbfbfd', 'stroke-width': 4, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, g); }); el('rect', { x: x - 3, y: by - 6, width: 6, height: 7, fill: '#4a3020' }, g); }
+function renderHExtras() {
+const g = geo(), back = $('#hxBack'), front = $('#hxFront'), smoke = $('#smokeL'); back.innerHTML = ''; front.innerHTML = ''; smoke.innerHTML = '';
+const X = H.extras, cx = g.cx, GY = g.GY;
+if (X.has('trees')) { tree(back, g.L - 34, 92); tree(back, g.L - 70, 60); }
+if (X.has('path')) for (let r = 0; r < 4; r++) { const y = GY + 8 + r * 10, sp = 9 + r * 7; [-1, 1].forEach((s, j) => el('ellipse', { cx: cx + s * sp, cy: y, rx: 6 + r, ry: 3 + r * .6, fill: CANDY_COLS[(r * 2 + j) % CANDY_COLS.length] }, front)); }
+if (X.has('canes')) [-1, 1].forEach(s => { const x = cx + s * 34, d = `M${x} ${GY}L${x} ${GY - 46}Q${x} ${GY - 58} ${x + s * 8} ${GY - 58}Q${x + s * 16} ${GY - 58} ${x + s * 16} ${GY - 50}`; el('path', { d, fill: 'none', stroke: '#F6F5F7', 'stroke-width': 6, 'stroke-linecap': 'round' }, front); el('path', { d, fill: 'none', stroke: '#C52A48', 'stroke-width': 6, 'stroke-dasharray': '5 5' }, front); });
+if (X.has('man')) { const mx = g.R + 32, m = el('g', {}, front), dS = { style: 'stroke:var(--dough)', 'stroke-linecap': 'round', fill: 'none' }; el('line', Object.assign({ x1: mx - 13, y1: GY - 22, x2: mx + 13, y2: GY - 22, 'stroke-width': 8 }, dS), m); el('line', Object.assign({ x1: mx, y1: GY - 26, x2: mx, y2: GY - 13, 'stroke-width': 14 }, dS), m); el('path', Object.assign({ d: `M${mx - 7} ${GY - 1}L${mx} ${GY - 14}L${mx + 7} ${GY - 1}`, 'stroke-width': 8, 'stroke-linejoin': 'round' }, dS), m); el('circle', { cx: mx, cy: GY - 35, r: 8, style: 'fill:var(--dough)' }, m); el('path', { d: `M${mx - 3} ${GY - 32}q3 3 6 0`, fill: 'none', stroke: '#fffaf3', 'stroke-width': 1.4, 'stroke-linecap': 'round' }, m); [[-3, -37], [3, -37]].forEach(([dx, dy]) => el('circle', { cx: mx + dx, cy: GY + dy, r: 1.3, fill: '#fffaf3' }, m)); [-23, -17].forEach(dy => el('circle', { cx: mx, cy: GY + dy, r: 1.8, fill: '#C52A48' }, m)); el('path', { d: `M${mx - 15} ${GY - 24}l3 4M${mx + 15} ${GY - 24}l-3 4`, stroke: '#fffaf3', 'stroke-width': 1.3, 'stroke-linecap': 'round' }, m); }
+if (X.has('gold')) for (let i = 0; i < 34; i++) { const x = rand(g.lx, g.rx), y = g.rl(x) + rand(-14, 20), s = Math.random(); el('circle', { cx: f1(x), cy: f1(y), r: .8 + s * 1.5, fill: s > .6 ? '#fff3cf' : '#d4b870', class: 'twk', style: `animation-delay:${(s * 1.8).toFixed(2)}s` }, front); }
+if (X.has('smoke')) { smoke.style.setProperty('--dur', '4.6s'); const x = g.chim.x + g.chim.w / 2, y = g.chim.top - 10; [0, 1, 2].forEach(i => el('path', { d: `M${x + (i - 1) * 4} ${y} c -9 -12 9 -24 0 -36 s -9 -24 0 -36`, style: `animation-delay:${i * 1.5}s` }, smoke)); }
+}
+function biteSpots() { const g = geo(); return [[g.lx + 6, g.eave + 8], [g.rx - 6, g.eave + 8], [g.chim.x + g.chim.w, g.chim.top - 2], [g.L + 2, g.GY - 8], [g.R - 1, g.T + 70], [g.cx, g.P + 4]]; }
+function renderBites() { const hg = $('#biteHoles'); hg.innerHTML = ''; const S = biteSpots(); for (let i = 0; i < H.bites; i++) { const [x, y] = S[i % S.length]; [[-6, 0, 9], [5, 2, 8], [0, -6, 7.5]].forEach(([dx, dy, r]) => el('circle', { cx: x + dx, cy: y + dy, r }, hg)); } }
+function inHouse(x, y) {
+const g = geo(); if (x < g.lx + 4 || x > g.rx - 4 || y > g.GY - 6 || y < g.rl(x) + 2) return false;
+if (y <= g.rl(x) + g.th) return true;
+if (x < g.L + 4 || x > g.R - 4 || y < g.gable(x) + 4) return false;
+if (x > g.cx - 26 && x < g.cx + 26 && y > 300) return false;
+return true;
+}
+function candySpot() {
+const g = geo();
+if (Math.random() < .6) { const x = rand(g.lx + 10, g.rx - 10); return [x, g.rl(x) + rand(4, g.th - 3)]; }
+for (let i = 0; i < 60; i++) { const x = rand(g.L + 8, g.R - 8), y = rand(g.P + g.th + 10, g.GY - 10); if (inHouse(x, y)) return [x, y]; }
+return [g.cx, g.T + 20];
+}
+function makeCandy(o) {
+const outer = el('g', {}), inner = el('g', { transform: `rotate(${o.rot})` }, outer);
+if (o.kind === 'gum') { el('path', { d: 'M-7.5 4 Q-7.5 -7 0 -7 Q7.5 -7 7.5 4 Z', fill: o.c, stroke: 'rgba(0,0,0,.25)', 'stroke-width': .7 }, inner); el('ellipse', { cx: -2.5, cy: -3, rx: 2, ry: 1.3, fill: '#fff', opacity: .6 }, inner); [[2, -1], [-1, 1.5], [3.5, 2]].forEach(([x, y]) => el('circle', { cx: x, cy: y, r: .8, fill: '#fff', opacity: .8 }, inner)); }
+else if (o.kind === 'mint') { el('circle', { r: 8, fill: '#fbfbfd', stroke: 'rgba(0,0,0,.2)', 'stroke-width': .7 }, inner); for (let k = 0; k < 4; k++) { const a1 = k * Math.PI / 2, a2 = a1 + Math.PI / 4; el('path', { d: `M0 0L${f1(Math.cos(a1) * 8)} ${f1(Math.sin(a1) * 8)}A8 8 0 0 1 ${f1(Math.cos(a2) * 8)} ${f1(Math.sin(a2) * 8)}Z`, fill: '#C52A48' }, inner); } el('circle', { r: 1.6, fill: '#fbfbfd' }, inner); }
+else { el('circle', { r: 4.4, fill: o.c, stroke: 'rgba(0,0,0,.22)', 'stroke-width': .6 }, inner); el('circle', { cx: -1.3, cy: -1.4, r: 1.2, fill: '#fff', opacity: .7 }, inner); }
+o.node = outer; o.inner = inner; return outer;
+}
+function addCandy(kind, at, quiet) {
+if (H.candies.length >= 60) { toast('Structural engineers say no more candy 🍬'); return; }
+let x, y; if (at && inHouse(at.x, at.y)) { x = at.x; y = at.y; } else [x, y] = candySpot();
+const o = { kind, x, y, c: pick(CANDY_COLS), rot: kind === 'gum' ? rand(-12, 12) : rand(0, 360) };
+H.candies.push(o); $('#candyL').appendChild(makeCandy(o));
+dropIn(o, o.rot, () => { if (!quiet || Math.random() < .5) kind === 'mint' ? tink() : plop(false); });
+updateCandyUI();
+}
+const C_MSGS = [[0, "Go on, it's all free."], [1, 'A modest, respectable start.'], [5, 'Now we are talking.'], [12, 'Sweet tooth detected.'], [22, 'Is there still gingerbread under there?'], [34, 'Legendary. Absolutely legendary.'], [48, 'This is a candy mansion now.']];
+function updateCandyUI() { const n = H.candies.length; $('#cCount').textContent = n; $('#cWord').textContent = n === 1 ? 'piece of candy' : 'pieces of candy'; $('#cMsg').textContent = countMsg(C_MSGS, n); }
+/* house option UIs */
+const styleOpts = $('#styleOpts');
+const STYLE_ICONS = { cottage: '<rect x="8" y="20" width="24" height="16" fill="#c98a4b"/><polygon points="4,22 20,8 36,22" fill="#a96b34"/>', chalet: '<rect x="11" y="24" width="18" height="12" fill="#c98a4b"/><polygon points="6,27 20,4 34,27" fill="#a96b34"/>', town: '<rect x="12" y="14" width="16" height="22" fill="#c98a4b"/><polygon points="9,16 20,5 31,16" fill="#a96b34"/>' };
+Object.entries(STYLES).forEach(([id, S]) => {
+const b = document.createElement('button'); b.className = 'opt'; b.dataset.id = id;
+b.innerHTML = `<svg viewBox="0 0 40 40">${STYLE_ICONS[id]}</svg><span>${S.name}<small>${S.desc}</small></span>`;
+b.onclick = () => { if (H.style === id) return; H.style = id; markSel(styleOpts, id); H.candies.forEach(c => c.node.remove()); H.candies = []; updateCandyUI(); renderHouse(); swish(.3, 700, 2000, .12); };
+styleOpts.appendChild(b);
+});
+chipSet($('#hxOpts'), H_EXTRAS, H.extras, id => { if (id === 'glow') H.glow = H.extras.has('glow'); renderHouse(); });
+markSel(styleOpts, H.style);
+/* ================= Flow ================= */
+const projOpts = $('#projOpts');
+projOpts.querySelectorAll('.opt').forEach(b => b.onclick = () => { pop(); startProject(b.dataset.id); });
+markSel(projOpts, state.proj);
+function showProj() { const P = state.proj, n = P === 'cocoa' ? 8 : 7; art.style.display = P === 'cocoa' ? 'none' : ''; $('#mug').style.display = P === 'cocoa' ? '' : 'none'; $('#wreathG').style.display = P === 'wreath' ? '' : 'none'; $('#houseG').style.display = P === 'house' ? '' : 'none'; if (stepsEl.children.length !== n) { stepsEl.innerHTML = ''; for (let i = 0; i < n; i++) stepsEl.appendChild(document.createElement('span')); } }
+const stepsEl = $('#steps'); for (let i = 0; i < 7; i++) stepsEl.appendChild(document.createElement('span'));
+function go(n) {
+state.step = n; const P = state.proj;
+$$('.step').forEach(s => s.classList.toggle('active', +s.dataset.step === n && (s.dataset.proj === 'all' || s.dataset.proj === P)));
+showProj();
+[...stepsEl.children].forEach((s, i) => { s.className = i < n ? 'on' : i === n ? 'cur' : ''; });
+document.body.classList.toggle('pick', n === 0);
+if (P === 'cocoa') Cocoa.enter(n); else if (P === 'wreath') renderWreath(); else renderHouse();
+const nf = P === 'cocoa' ? ['#nameIn', 7] : P === 'wreath' ? ['#wName', 6] : ['#hName', 6];
+if (n === nf[1] && $(nf[0]).value) $(nf[0]).dispatchEvent(new Event('input'));
+if (window.innerWidth < 900 && n > 0) window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+$$('[data-next]').forEach(b => b.addEventListener('click', () => { swish(.3, 800, 2600, .1); go(state.step + 1); }));
+$$('[data-back]').forEach(b => b.addEventListener('click', () => go(state.step - 1)));
+function makeHold(btn, cfg) {
+let on = false, last = 0;
+const loop = now => { if (!on) return; const dt = Math.min(.05, (now - last) / 1000); last = now; cfg.tick(dt); if (cfg.full()) { stop(); cfg.onFull(); return; } requestAnimationFrame(loop); };
+const start = e => { if (e && e.preventDefault) e.preventDefault(); if (on || cfg.full()) return; on = true; btn.classList.add('pouring'); btn.textContent = cfg.onLabel; cfg.onStart(); last = performance.now(); requestAnimationFrame(loop); };
+const stop = () => { if (!on) return; on = false; btn.classList.remove('pouring'); btn.textContent = cfg.full() ? cfg.fullLabel : cfg.moreLabel; cfg.onStop(); };
+btn.addEventListener('pointerdown', start);
+['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => btn.addEventListener(ev, stop));
+btn.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) start(e); });
+btn.addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') stop(); });
+btn.addEventListener('contextmenu', e => e.preventDefault());
+return { start, stop };
+}
+/* wrap */
+function updateWrapUI() {
+$('#wrapFill').style.width = (W.cov * 100) + '%'; $('#wrapNext').disabled = W.cov < .6;
+const s = $('#wrapStatus'), c = W.cov;
+s.textContent = c <= 0 ? '' : c < .3 ? 'Keep tucking…' : c < .6 ? 'Getting there. Still a little sparse.' : c < 1 ? 'Looking lush ✦' : 'Full and fluffy, all the way around!';
+}
+const wrap = makeHold($('#wrapBtn'), {
+tick: dt => { W.cov = Math.min(1, W.cov + dt * .28); updateCoverage(); const [x, y] = ringPt(W.cov, rand(-16, 16)); const gl = $('#wrapGlint'); gl.setAttribute('cx', f1(x)); gl.setAttribute('cy', f1(y)); gl.setAttribute('opacity', .9); updateWrapUI(); },
+full: () => W.cov >= 1, onFull: () => { toast('Full and fluffy 🌲'); chime(); },
+onStart: () => loopStart('rustle'), onStop: () => { loopStop(); $('#wrapGlint').setAttribute('opacity', 0); },
+onLabel: 'Wrapping… let go to stop', moreLabel: 'Press & hold to wrap more', fullLabel: 'All wrapped!'
+});
+/* bake */
+function bakeLabel(b) { return b < .5 ? 'Soft and doughy' : b < .8 ? 'Lightly golden' : b < .97 ? 'Perfectly golden brown' : 'Extra crispy'; }
+function updateBakeUI() {
+const c = doughColors(); $('#bakeFill').style.width = (H.bake * 100) + '%'; $('#bakeFill').style.background = `linear-gradient(90deg, rgb(236,207,160), ${c.dough})`;
+$('#bakeNext').disabled = H.bake < .5;
+const b = H.bake; $('#bakeStatus').textContent = b <= 0 ? '' : b < .3 ? 'Still doughy…' : b < .55 ? 'Starting to smell amazing…' : b < .8 ? 'Almost golden…' : b < .97 ? 'Golden brown. Perfect ✦' : 'Extra crispy 😅';
+}
+const bake = makeHold($('#bakeBtn'), {
+tick: dt => { H.bake = Math.min(1, H.bake + dt * .2); setDough(); if (H.bake >= .8 && !goldenRang) { goldenRang = true; ding(); toast('Ding! Golden brown ✦'); } updateBakeUI(); },
+full: () => H.bake >= 1, onFull: () => toast("Okay, that's extra crispy 😅"),
+onStart: () => { loopStart('oven'); $('#ovenGlow').style.transition = 'opacity .4s'; $('#ovenGlow').setAttribute('opacity', 1); },
+onStop: () => { loopStop(); $('#ovenGlow').setAttribute('opacity', 0); },
+onLabel: 'Baking… let go to stop', moreLabel: 'Press & hold to bake more', fullLabel: 'Fully baked!'
+});
+/* lights + icing drag */
+let dragging = false, lastAng = null, lastPt = null, squishAcc = 0, lightsClinked = 0;
+function applyLights(d) {
+lightTotal += Math.abs(d); W.lights = clamp(lightTotal / (TAU * 2), 0, 1);
+const nb = Math.floor(W.lights * NB); if (nb > lightsClinked) { lightsClinked = nb; if (nb % 2) tink(); }
+$('#lightBar').style.width = (W.lights * 100) + '%';
+if (W.lights >= 1 && $('#lightNext').disabled) { $('#lightNext').disabled = false; $('#lightStatus').textContent = 'Twinkling all the way around ✦'; chime(); }
+else if (W.lights < 1) $('#lightStatus').textContent = W.lights > .5 ? 'One lap down, keep going…' : 'Round and round we go…';
+renderLights();
+}
+function applyIcing(dist) {
+iceTotal += dist; H.icing = clamp(iceTotal / 1700, 0, 1);
+squishAcc += dist; if (squishAcc > 70) { squishAcc = 0; squish(); }
+$('#iceBar').style.width = (H.icing * 100) + '%'; updateIcing();
+if (H.icing >= 1 && $('#iceNext').disabled) { $('#iceNext').disabled = false; $('#iceStatus').textContent = 'Bakery-window worthy ✦'; chime(); }
+else if (H.icing < 1) $('#iceStatus').textContent = H.icing > .5 ? 'Steady hand, looking good…' : 'Squeeze gently…';
+}
+function dragAt(p) {
+if (state.proj === 'wreath') { const a = Math.atan2(p.y - CY, p.x - CX); if (lastAng !== null) { let d = a - lastAng; if (d > Math.PI) d -= TAU; if (d < -Math.PI) d += TAU; applyLights(d); } lastAng = a; }
+else { const tip = $('#pipeTip'); tip.setAttribute('cx', f1(p.x)); tip.setAttribute('cy', f1(p.y)); tip.setAttribute('opacity', 1); if (lastPt) applyIcing(Math.min(60, Math.hypot(p.x - lastPt.x, p.y - lastPt.y))); lastPt = p; }
+}
+$('#autoLights').onclick = () => { const t0 = performance.now(); let prev = 0; const run = now => { const k = Math.min(1, (now - t0) / 2600), tg = k * TAU * 2.05; applyLights(tg - prev); prev = tg; if (k < 1) requestAnimationFrame(run); }; requestAnimationFrame(run); };
+$('#autoIce').onclick = () => {
+const g = geo(), t0 = performance.now(), tip = $('#pipeTip'); let prev = 0;
+const run = now => { const k = Math.min(1, (now - t0) / 2800), tg = k * 1760; applyIcing(tg - prev); prev = tg; const x = g.L + (g.R - g.L) * (.5 + .45 * Math.sin(k * 18)), y = g.P + 30 + (g.GY - g.P - 50) * k; tip.setAttribute('cx', f1(x)); tip.setAttribute('cy', f1(y)); tip.setAttribute('opacity', k < 1 ? 1 : 0); if (k < 1) requestAnimationFrame(run); };
+requestAnimationFrame(run);
+};
+art.addEventListener('pointerdown', e => {
+const s = state.step, P = state.proj;
+if (s === 2) (P === 'wreath' ? wrap : bake).start(e);
+else if (s === 3) { dragging = true; lastAng = null; lastPt = null; art.setPointerCapture(e.pointerId); dragAt(svgPoint(e)); }
+else if (s === 4) { const p = svgPoint(e); if (P === 'wreath') addOrn(pick(['bauble', 'bauble', 'cone', 'berry']), p); else addCandy(pick(['gum', 'gum', 'mint', 'dot']), p); }
+});
+art.addEventListener('pointermove', e => { if (dragging) dragAt(svgPoint(e)); });
+['pointerup', 'pointercancel'].forEach(ev => art.addEventListener(ev, () => { dragging = false; lastAng = null; lastPt = null; $('#pipeTip').setAttribute('opacity', 0); if (state.step === 2) { wrap.stop(); bake.stop(); } }));
+art.addEventListener('pointerleave', () => { if (state.step === 2) { wrap.stop(); bake.stop(); } });
+/* ornament + candy buttons */
+$('#addBauble').onclick = () => addOrn('bauble');
+$('#addCone').onclick = () => addOrn('cone');
+$('#addBerry').onclick = () => addOrn('berry');
+$('#addOHandful').onclick = () => { for (let i = 0; i < 6; i++) setTimeout(() => addOrn(pick(['bauble', 'bauble', 'cone', 'berry']), null, true), i * 110); };
+$('#undoO').onclick = () => { const o = W.orns.pop(); if (!o) return; o.node.remove(); pop(); updateOrnUI(); };
+$('#addGum').onclick = () => addCandy('gum');
+$('#addMint').onclick = () => addCandy('mint');
+$('#addDots').onclick = () => { for (let i = 0; i < 3; i++) setTimeout(() => addCandy('dot', null, i > 0), i * 90); };
+$('#addCHandful').onclick = () => { for (let i = 0; i < 7; i++) setTimeout(() => addCandy(pick(['gum', 'gum', 'mint', 'dot', 'dot']), null, true), i * 100); };
+$('#undoC').onclick = () => { const o = H.candies.pop(); if (!o) return; o.node.remove(); pop(); updateCandyUI(); };
+/* names */
+$('#wName').addEventListener('input', e => { W.name = e.target.value.trim().slice(0, 16); renderBow(); });
+$('#hName').addEventListener('input', e => { H.name = e.target.value.trim().slice(0, 14); renderHouse(); });
+$('#wName').addEventListener('keydown', e => { if (e.key === 'Enter') serveWreath(); });
+$('#hName').addEventListener('keydown', e => { if (e.key === 'Enter') serveHouse(); });
+$('#wServe').onclick = serveWreath; $('#hServe').onclick = serveHouse;
+function recipe(rows) { return rows.map(([k, v]) => `<li><span>${k}</span>${escapeHtml(v)}</li>`).join(''); }
+function serveWreath() {
+document.body.classList.add('done'); go(7); chime(); setTimeout(chime, 450); burst(); setTimeout(swing, 500);
+const ex = W_EXTRAS.filter(t => W.extras.has(t.id)).map(t => t.name.toLowerCase()), n = W.orns.length;
+$('#wRecipe').innerHTML = recipe([['Greenery', GREENS[W.green].name], ['Lights', W.lights > .05 ? LIGHTS[W.lightsCol].name : 'None, keeping it natural'], ['Ornaments', n === 0 ? 'None (bold choice)' : String(n)], ['Bow', `${BOWS[W.bow].name} on the ${W.bowPos}`], ['Extras', ex.length ? ex.join(', ') : 'Keeping it classic'], ['Banner', W.name || 'Left blank']]);
+}
+function serveHouse() {
+document.body.classList.add('done'); H.glow = true; H.extras.add('glow'); $('#hxOpts [data-id="glow"]').classList.add('sel');
+go(7); chime(); setTimeout(chime, 450); burst();
+const ex = H_EXTRAS.filter(t => H.extras.has(t.id)).map(t => t.name.toLowerCase()), n = H.candies.length;
+$('#hRecipe').innerHTML = recipe([['House', STYLES[H.style].name], ['Bake', bakeLabel(H.bake)], ['Icing', 'Hand-piped'], ['Candy', n === 0 ? 'None (bold choice)' : `${n} piece${n === 1 ? '' : 's'}`], ['Touches', ex.length ? ex.join(', ') : 'Keeping it classic'], ['Sign', H.name || 'Left blank']]);
+}
+function swing() { jingle(); $('#wreathG').animate([{ transform: 'rotate(0deg)' }, { transform: 'rotate(6deg)' }, { transform: 'rotate(-4.5deg)' }, { transform: 'rotate(3deg)' }, { transform: 'rotate(-1.5deg)' }, { transform: 'rotate(0deg)' }], { duration: 1900, easing: 'ease-out' }); }
+const HANG_LINES = ['Jingle jingle!', 'Door-worthy.', 'So festive', 'Neighbors: jealous'];
+let hangs = 0;
+$('#hangBtn').onclick = () => { swing(); floatText(HANG_LINES[hangs++ % HANG_LINES.length]); };
+$('#wLitBtn').onclick = () => { W.lit = !W.lit; renderLights(); W.lit ? chime() : pop(); if (W.lights <= .05) toast('No lights on this one. Go back a few steps to add some!'); };
+$('#hLitBtn').onclick = () => { H.glow = !H.glow; if (H.glow) H.extras.add('glow'); else H.extras.delete('glow'); $('#hxOpts [data-id="glow"]').classList.toggle('sel', H.glow); renderHouse(); H.glow ? chime() : pop(); };
+const BITE_LINES = ['Crunch!', 'Mmm, gingerbread', 'Worth it.', 'Just one more…', 'Oops.', 'No regrets'];
+$('#biteBtn').onclick = () => {
+if (H.bites >= 6) { toast('Okay, save some for the group 😄'); return; }
+H.bites++; renderBites(); crunch(); floatText(BITE_LINES[(H.bites - 1) % BITE_LINES.length]);
+art.animate([{ transform: 'scale(1.03) rotate(0)' }, { transform: 'scale(1.03) rotate(-1.5deg)' }, { transform: 'scale(1.03) rotate(1deg)' }, { transform: 'scale(1.03) rotate(0)' }], { duration: 300 });
+if (H.bites === 6) $('#biteBtn').textContent = "Okay, I'm full 😄";
+};
+/* reset + switch */
+function resetWreath() {
+W.orns.forEach(o => o.node.remove()); Object.assign(W, { cov: 0, lights: 0, orns: [], name: '', lit: true }); W.extras.clear(); lightTotal = 0; lightsClinked = 0;
+$('#wxOpts').querySelectorAll('.chip').forEach(c => c.classList.remove('sel'));
+$('#wrapBtn').textContent = 'Press & hold to wrap'; $('#lightBar').style.width = '0'; $('#lightNext').disabled = true; $('#lightStatus').textContent = 'Round and round we go…'; $('#wName').value = '';
+updateWrapUI(); updateOrnUI();
+}
+function resetHouse() {
+H.candies.forEach(o => o.node.remove()); Object.assign(H, { bake: 0, icing: 0, candies: [], name: '', glow: false, bites: 0 }); H.extras.clear(); iceTotal = 0; goldenRang = false;
+$('#hxOpts').querySelectorAll('.chip').forEach(c => c.classList.remove('sel'));
+$('#bakeBtn').textContent = 'Press & hold to bake'; $('#iceBar').style.width = '0'; $('#iceNext').disabled = true; $('#iceStatus').textContent = 'Squeeze gently…'; $('#hName').value = ''; $('#biteBtn').textContent = 'Take a bite 🍪';
+setDough(); updateBakeUI(); updateCandyUI();
+}
+function startProject(p) { document.body.classList.remove('done'); state.proj = p; markSel(projOpts, p); if (p === 'wreath') resetWreath(); else if (p === 'house') resetHouse(); else Cocoa.reset(); applyNames(); go(1); }
+$('#wAgain').onclick = () => startProject('wreath');
+$('#hAgain').onclick = () => startProject('house');
+/* save picture */
+async function saveArt() {
+try {
+const clone = art.cloneNode(true);
+clone.setAttribute('xmlns', SVGNS); clone.setAttribute('xmlns:xlink', 'http://www.w3.org/1999/xlink'); clone.setAttribute('width', 760); clone.setAttribute('height', 798);
+clone.removeAttribute('class'); clone.removeAttribute('style');
+clone.querySelectorAll('#pipeTip,#wrapGlint,#ovenGlow,#ripples').forEach(n => n.remove());
+clone.querySelectorAll('#smokeL path').forEach((p, i) => { p.setAttribute('fill', 'none'); p.setAttribute('stroke', '#fff'); p.setAttribute('stroke-width', 6); p.setAttribute('stroke-linecap', 'round'); p.setAttribute('opacity', .3); p.setAttribute('transform', `translate(0 ${-6 - i * 10})`); });
+let str = new XMLSerializer().serializeToString(clone);
+const c = doughColors(); Object.keys(c).forEach(k => { str = str.split(`var(--${k})`).join(c[k]); });
+const img = new Image(); img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(str); await img.decode();
+const Wd = 1080, Ht = 1350, cv = document.createElement('canvas'); cv.width = Wd; cv.height = Ht; const g = cv.getContext('2d');
+g.fillStyle = '#0D0D0F'; g.fillRect(0, 0, Wd, Ht);
+let rg = g.createRadialGradient(Wd / 2, Ht * 1.05, 50, Wd / 2, Ht * 1.05, 900); rg.addColorStop(0, 'rgba(197,42,72,.6)'); rg.addColorStop(1, 'rgba(13,13,15,0)'); g.fillStyle = rg; g.fillRect(0, 0, Wd, Ht);
+rg = g.createRadialGradient(Wd / 2, Ht * .55, 20, Wd / 2, Ht * .55, 520); rg.addColorStop(0, 'rgba(224,74,96,.2)'); rg.addColorStop(1, 'rgba(13,13,15,0)'); g.fillStyle = rg; g.fillRect(0, 0, Wd, Ht);
+for (let i = 0; i < 110; i++) { const sp = FLAKES[pickFlake()], z = sp.w * 2; g.save(); g.globalAlpha = rand(.35, .9); g.translate(rand(0, Wd), rand(0, Ht)); g.rotate(rand(0, 6.28)); g.drawImage(sp.c, -z / 2, -z / 2, z, z); g.restore(); }
+g.drawImage(img, (Wd - 760) / 2, 300, 760, 798);
+const isW = state.proj === 'wreath', n = isW ? W.orns.length : H.candies.length;
+const title = isW ? (W.name || 'My Holiday Wreath') : (H.name || 'My Gingerbread House');
+const sub = isW ? `${GREENS[W.green].name} · ${n} ornament${n === 1 ? '' : 's'}` : `${STYLES[H.style].name} · ${n} piece${n === 1 ? '' : 's'} of candy`;
+g.textAlign = 'center';
+g.fillStyle = '#d4b870'; g.font = '600 26px Inter, sans-serif'; g.fillText('THE HOLIDAY WORKSHOP', Wd / 2, 110);
+g.fillStyle = '#F3F2F4'; g.font = `italic 700 ${title.length > 16 ? 70 : 84}px Fraunces, Georgia, serif`; g.fillText(title, Wd / 2, 205);
+g.fillStyle = '#AAA9AE'; g.font = '500 30px Inter, sans-serif'; g.fillText(sub, Wd / 2, 262);
+g.fillStyle = '#d4b870'; g.font = 'italic 500 36px Fraunces, Georgia, serif'; g.fillText(SET.imageLine, Wd / 2, Ht - 60);
+const blob = await new Promise(r => cv.toBlob(r, 'image/png'));
+const fname = isW ? 'my-wreath.png' : 'my-gingerbread-house.png', file = new File([blob], fname, { type: 'image/png' });
+if (navigator.canShare && navigator.canShare({ files: [file] }) && /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)) await navigator.share({ files: [file], title: isW ? 'My wreath' : 'My gingerbread house' });
+else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = fname; document.body.appendChild(a); a.click(); a.remove(); toast('Saved! Share it with the group 📸'); }
+} catch (err) { if (err && err.name !== 'AbortError') toast('Hmm, couldn’t save. Try a screenshot!'); }
+}
+$('#wSave').onclick = saveArt; $('#hSave').onclick = saveArt;
+/* audio buttons */
+$('#musicBtn').onclick = () => { if (!ctx) return; musicOn = !musicOn; $('#musicBtn').classList.toggle('off', !musicOn); if (musicOn) { musicBus.gain.cancelScheduledValues(ctx.currentTime); musicBus.gain.setTargetAtTime(.55, ctx.currentTime, .1); startSong(songIdx, ctx.currentTime + .2); } else stopMusic(); };
+$('#skipBtn').onclick = () => { if (!ctx || !musicOn) return; musicBus.gain.cancelScheduledValues(ctx.currentTime); musicBus.gain.setValueAtTime(musicBus.gain.value, ctx.currentTime); musicBus.gain.linearRampToValueAtTime(0, ctx.currentTime + .25); musicBus.gain.linearRampToValueAtTime(.55, ctx.currentTime + .9); startSong(songIdx + 1, ctx.currentTime + .7); };
+$('#fireBtn').onclick = () => { if (!ctx) return; fireOn = !fireOn; $('#fireBtn').classList.toggle('off', !fireOn); fireOn ? startFire() : stopFire(); };
+document.addEventListener('visibilitychange', () => { if (!ctx) return; if (document.hidden) ctx.suspend(); else ctx.resume(); });
+/* ---------------- Snow & lights ---------------- */
+const cv = $('#snow'), cx2 = cv.getContext('2d'); let flakes = [], VW = 0, VH = 0, DPR = 1, burstFlakes = [];
+function makeFlake(r) {
+const S = 2, d = Math.ceil(r * 2 * S + 8), c = document.createElement('canvas'); c.width = c.height = d;
+const g = c.getContext('2d'); g.translate(d / 2, d / 2); g.scale(S, S); g.strokeStyle = '#F6F5F7'; g.lineCap = 'round'; g.lineWidth = Math.max(.7, r / 6.5); g.shadowColor = 'rgba(255,255,255,.9)'; g.shadowBlur = r * .6;
+for (let i = 0; i < 6; i++) { g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -r); if (r > 3) { g.moveTo(0, -r * .5); g.lineTo(-r * .3, -r * .78); g.moveTo(0, -r * .5); g.lineTo(r * .3, -r * .78); } if (r > 6) { g.moveTo(0, -r * .25); g.lineTo(-r * .18, -r * .4); g.moveTo(0, -r * .25); g.lineTo(r * .18, -r * .4); } g.stroke(); g.rotate(Math.PI / 3); }
+g.beginPath(); g.arc(0, 0, Math.max(.6, r * .12), 0, 6.283); g.fillStyle = '#fff'; g.fill();
+return { c, w: d / S };
+}
+const FLAKES = [2.6, 3.6, 5, 7, 9.5].map(makeFlake);
+function pickFlake() { const x = Math.random(); return x < .32 ? 0 : x < .6 ? 1 : x < .82 ? 2 : x < .95 ? 3 : 4; }
+function resize() {
+DPR = Math.min(2, window.devicePixelRatio || 1); VW = innerWidth; VH = innerHeight;
+cv.width = VW * DPR; cv.height = VH * DPR; cv.style.width = VW + 'px'; cv.style.height = VH + 'px';
+const count = Math.round(Math.min(150, VW * VH / 9500));
+flakes = Array.from({ length: count }, () => { const k = pickFlake(); return { x: rand(0, VW), y: rand(0, VH), k, v: .35 + k * .18 + rand(0, .35), d: rand(0, 6.28), o: rand(.45, .95), rot: rand(0, 6.28), vr: rand(-.012, .012) }; });
+drawLights();
+}
+function drawLights() {
+const L = $('#lights'); L.innerHTML = ''; L.setAttribute('viewBox', `0 0 ${VW} 70`);
+const n = Math.max(8, Math.round(VW / 70)); let d = 'M0 6'; const pts = [];
+for (let i = 0; i <= n; i++) { const x = i * VW / n, mid = x + VW / n / 2; d += ` Q${mid - VW / n / 2 + VW / n / 4} 30 ${x + VW / n} 6`; pts.push([mid, 22]); }
+el('path', { d, fill: 'none', stroke: '#303036', 'stroke-width': 2 }, L);
+const cols = ['#E04A60', '#F3F2F4', '#d4b870', '#4cc38a', '#C9C9CE'];
+pts.forEach(([x, y], i) => { if (x > VW) return; const c = cols[i % cols.length]; el('rect', { x: x - 3, y: y - 6, width: 6, height: 6, rx: 1, fill: '#424249' }, L); el('ellipse', { cx: x, cy: y + 7, rx: 5, ry: 8, fill: c, class: 'bulb', style: `animation-delay:${(i * .37 % 2.6).toFixed(2)}s;filter:drop-shadow(0 0 6px ${c})` }, L); });
+}
+function snowLoop() {
+cx2.setTransform(DPR, 0, 0, DPR, 0, 0); cx2.clearRect(0, 0, VW, VH);
+flakes.forEach(f => { f.y += f.v; f.d += .01; f.x += Math.sin(f.d) * .4; f.rot += f.vr; if (f.y > VH + 12) { f.y = -12; f.x = rand(0, VW); } const sp = FLAKES[f.k], c = Math.cos(f.rot) * DPR, sn = Math.sin(f.rot) * DPR; cx2.setTransform(c, sn, -sn, c, f.x * DPR, f.y * DPR); cx2.globalAlpha = f.o; cx2.drawImage(sp.c, -sp.w / 2, -sp.w / 2, sp.w, sp.w); });
+cx2.setTransform(DPR, 0, 0, DPR, 0, 0);
+burstFlakes = burstFlakes.filter(b => b.life > 0);
+burstFlakes.forEach(b => { b.x += b.vx; b.y += b.vy; b.vy += .06; b.vx *= .99; b.life -= .012; cx2.globalAlpha = Math.max(0, b.life); cx2.fillStyle = b.c; cx2.beginPath(); cx2.arc(b.x, b.y, b.r, 0, 6.283); cx2.fill(); });
+cx2.globalAlpha = 1; requestAnimationFrame(snowLoop);
+}
+function burst() { const r = (state.proj === 'cocoa' ? $('#mug') : art).getBoundingClientRect(), ox = r.left + r.width * .5, oy = r.top + r.height * .35, cols = ['#d4b870', '#F3F2F4', '#E04A60', '#C9C9CE', '#fff3cf', '#4cc38a']; for (let i = 0; i < 120; i++) { const a = rand(0, 6.283), sp = rand(2, 8); burstFlakes.push({ x: ox, y: oy, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 3, r: rand(1.5, 4), c: cols[i % cols.length], life: rand(.8, 1.4) }); } }
+addEventListener('resize', resize);
+resize(); snowLoop();
+/* ================= Card, settings, sharing ================= */
+const SET = Object.assign({ hostName: '', signoff: "Let's start the fun!", imageLine: 'Made by the fire ♥', myLink: '', myLinkLabel: '', privacyUrl: '', termsUrl: '' }, window.CARD_SETTINGS || {});
+const TEMPLATE_URL = 'https://www.skool.com/explore-the-possibilities-1910/about?utm_source=holiday_card';
+const qs = new URLSearchParams(location.search.length > 1 ? location.search : location.hash.replace(/^#\??/, ''));
+const cut = (k, n) => (qs.get(k) || '').replace(/\s+/g, ' ').trim().slice(0, n);
+const CARD = { to: cut('to', 30), from: cut('from', 30), msg: (qs.get('m') || '').trim().slice(0, 400), made: cut('made', 10), d: cut('d', 140) };
+const goMain = n => go(n);
+const Cocoa = (() => {
+const CX = 190, RIMY = 150, ORX = 104, ORY = 27, MAXM = 45;
+const go = n => goMain(n + 1);
+const SND_FILES = { pour: 'https://app.activateai.pro/objects/quick-uploads/276/4e665d950cad6d31.MP3', sip: 'https://app.activateai.pro/objects/quick-uploads/276/da47b5061b6722c1.MP3' };
+const SND = {}, SND_RAW = {};
+const sndFetch = Object.fromEntries(Object.entries(SND_FILES).map(([k, url]) => [k,
+fetch(url, { credentials: 'omit' }).then(r => r.ok ? r.arrayBuffer() : null).then(b => { if (b) SND_RAW[k] = b; }).catch(() => {})]));
+function loadSounds() {
+Object.keys(SND_FILES).forEach(k => sndFetch[k].then(() => {
+const raw = SND_RAW[k]; if (!raw || !ctx) return;
+try { ctx.decodeAudioData(raw.slice(0), d => { SND[k] = d; }, () => {}); } catch (e) {}
+}));
+}
+/* ---------------- Data ---------------- */
+const MUGS = {
+garnet:   { name: 'Garnet Glow',   fill: 'url(#g-garnet)',   rim: '#B52240', sw: 'linear-gradient(135deg,#5C0D1C,#C52A48,#701426)', decal: null,      text: '#d4b870', stroke: '#4A0B16' },
+silver:   { name: 'Polished Silver', fill: 'url(#g-silver)', rim: '#d9d8dc', sw: 'linear-gradient(135deg,#626168,#F3F2F4,#74737A)', decal: '#9E1F3A', text: '#9E1F3A', stroke: '#f3f2f4' },
+obsidian: { name: 'Midnight',      fill: 'url(#g-obsidian)', rim: '#2a2a2f', sw: 'linear-gradient(135deg,#050506,#424249,#0D0D0F)', decal: '#C9C9CE', text: '#d4b870', stroke: '#050506' },
+snow:     { name: 'Fresh Snow',    fill: 'url(#g-snow)',     rim: '#f3f2f4', sw: 'linear-gradient(135deg,#bdbcc1,#ffffff,#a9a7ad)', decal: '#C52A48', text: '#9E1F3A', stroke: '#ffffff' },
+stripe:   { name: 'Candy Cane',    fill: 'url(#p-stripe)',   rim: '#F6F5F7', sw: 'repeating-linear-gradient(45deg,#9E1F3A 0 7px,#F6F5F7 7px 14px)', decal: null, text: '#ffffff', stroke: '#701426' },
+};
+const FLAVORS = {
+classic:    { name: 'Classic Milk Chocolate', desc: 'Creamy, cozy, exactly like you remember', c1: '#8a5233', c2: '#5e3322' },
+dark:       { name: 'Midnight Dark',          desc: 'Rich, deep and a little bit fancy',      c1: '#5a3020', c2: '#2e170f' },
+peppermint: { name: 'Candy Cane Peppermint',  desc: 'Chocolate with a cool minty swirl',      c1: '#7d4a33', c2: '#4f2a1c', swirl: '#F3F2F4' },
+spiced:     { name: 'Fireside Spiced',        desc: 'Cinnamon and a whisper of warm spice',   c1: '#9a5630', c2: '#653219' },
+white:      { name: 'Salted Caramel Mocha',   desc: 'Buttery caramel melted into chocolate',  c1: '#94573a', c2: '#5f3523' },
+};
+const HEATS = {
+warm:   { name: 'Cozy warm',          deg: 150, steam: .42, dur: 5.2 },
+hot:    { name: 'Perfectly hot',      deg: 175, steam: .7,  dur: 4.1 },
+scorch: { name: 'Fireside scorching', deg: 195, steam: 1,   dur: 3.1 },
+};
+const TOPS = [
+{ id: 'cream',     name: 'Whipped cream' },
+{ id: 'cane',      name: 'Candy cane' },
+{ id: 'shavings',  name: 'Chocolate shavings' },
+{ id: 'sprinkles', name: 'Holiday sprinkles' },
+{ id: 'mint',      name: 'Crushed peppermint' },
+{ id: 'cinnamon',  name: 'Cinnamon stick' },
+{ id: 'gold',      name: 'Gold sparkle dust' },
+];
+const STEP_NAMES = ['Mug', 'Cocoa', 'Pour', 'Stir', 'Mallows', 'Toppings', 'Name'];
+const state = { step: 0, mug: 'garnet', flavor: 'classic', heat: 'hot', level: 0, stir: 0, stirAngle: 0, toasted: false, tops: new Set(), name: '', mallows: [], sips: 0 };
+// fixed random seeds so toppings don't jump around on re-render
+const seeds = Array.from({ length: 80 }, () => ({ a: Math.random() * Math.PI * 2, r: Math.sqrt(Math.random()), rot: rand(0, 180), c: Math.floor(Math.random() * 5), s: Math.random() }));
+const speckSeeds = Array.from({ length: 34 }, () => ({ a: Math.random() * Math.PI * 2, r: Math.sqrt(Math.random()) * .85, s: rand(1.5, 4.5) }));
+/* sound effects */
+function plop(big) {
+if (!ctx) return; const t = ctx.currentTime;
+const o = ctx.createOscillator(), g = ctx.createGain(); o.type = 'sine';
+o.frequency.setValueAtTime(big ? 380 : 620, t); o.frequency.exponentialRampToValueAtTime(big ? 110 : 190, t + .13);
+g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(big ? .45 : .32, t + .008); g.gain.exponentialRampToValueAtTime(.0005, t + .2);
+o.connect(g); g.connect(sfxBus); o.start(t); o.stop(t + .25);
+}
+function clink() {
+if (!ctx) return; const t = ctx.currentTime;
+[2637, 3951, 5274].forEach((f, i) => { const o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.value = f * rand(.99, 1.01); g.gain.setValueAtTime(.12 / (i + 1), t); g.gain.exponentialRampToValueAtTime(.0003, t + .5 - i * .1); o.connect(g); g.connect(sfxBus); o.start(t); o.stop(t + .55); });
+}
+function swish(dur = .35, from = 600, to = 2400, vol = .25) {
+if (!ctx) return; const t = ctx.currentTime, n = noise(), bp = ctx.createBiquadFilter(), g = ctx.createGain();
+bp.type = 'bandpass'; bp.Q.value = 1.2; bp.frequency.setValueAtTime(from, t); bp.frequency.exponentialRampToValueAtTime(to, t + dur);
+g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + dur * .3); g.gain.linearRampToValueAtTime(0, t + dur);
+n.connect(bp); bp.connect(g); g.connect(sfxBus); n.start(t, Math.random()); n.stop(t + dur + .05);
+}
+function bubble(t, f, dur, vol) {
+const o = ctx.createOscillator(), g = ctx.createGain(); o.type = 'sine';
+o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(f * rand(1.6, 2.5), t + dur);
+g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .003); g.gain.exponentialRampToValueAtTime(.0005, t + dur);
+o.connect(g); g.connect(sfxBus); o.start(t); o.stop(t + dur + .02);
+}
+function sipSound() {
+if (!ctx) return;
+if (SND.sip) { const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = SND.sip; g.gain.value = 1; s.connect(g); g.connect(sfxBus); s.start(); return; }
+const t0 = ctx.currentTime;
+// soft air drawn in across the hot liquid
+const n = noise(), hp = ctx.createBiquadFilter(), bp = ctx.createBiquadFilter(), g = ctx.createGain();
+hp.type = 'highpass'; hp.frequency.value = 900; bp.type = 'bandpass'; bp.Q.value = .8;
+bp.frequency.setValueAtTime(1700, t0); bp.frequency.linearRampToValueAtTime(2700, t0 + .65);
+g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(.07, t0 + .08); g.gain.linearRampToValueAtTime(.05, t0 + .55); g.gain.linearRampToValueAtTime(0, t0 + .72);
+n.connect(hp); hp.connect(bp); bp.connect(g); g.connect(sfxBus); n.start(t0, Math.random()); n.stop(t0 + .75);
+// the liquid slurp: lots of tiny rising bubbles
+for (let i = 0; i < 38; i++) bubble(t0 + .04 + Math.pow(Math.random(), 1.2) * .62, rand(450, 1500), rand(.015, .045), rand(.04, .12));
+// swallow
+const gt = t0 + .98, o = ctx.createOscillator(), og = ctx.createGain(); o.type = 'sine';
+o.frequency.setValueAtTime(230, gt); o.frequency.exponentialRampToValueAtTime(70, gt + .12);
+og.gain.setValueAtTime(0, gt); og.gain.linearRampToValueAtTime(.32, gt + .01); og.gain.exponentialRampToValueAtTime(.001, gt + .17);
+o.connect(og); og.connect(sfxBus); o.start(gt); o.stop(gt + .2);
+bubble(gt + .03, 360, .06, .1);
+// contented little exhale
+const b = noise(), bf = ctx.createBiquadFilter(), bg = ctx.createGain(), bt = t0 + 1.35;
+bf.type = 'bandpass'; bf.frequency.value = 1100; bf.Q.value = .6;
+bg.gain.setValueAtTime(0, bt); bg.gain.linearRampToValueAtTime(.05, bt + .12); bg.gain.linearRampToValueAtTime(0, bt + .6);
+b.connect(bf); bf.connect(bg); bg.connect(sfxBus); b.start(bt, Math.random()); b.stop(bt + .65);
+}
+function chime() {
+if (!ctx) return; const t = ctx.currentTime;
+['C6', 'E6', 'G6', 'C7', 'E7'].forEach((n, i) => celestaSfx(freq(n), t + i * .09));
+}
+function celestaSfx(f, t) { const o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.12, t + .005); g.gain.exponentialRampToValueAtTime(.0005, t + 1.4); o.connect(g); g.connect(sfxBus); o.start(t); o.stop(t + 1.5); }
+function pop() { if (!ctx) return; celestaSfx(rand(1200, 1700), ctx.currentTime); }
+let pourNodes = null;
+function pourStart() {
+if (!ctx || pourNodes) return;
+if (SND.pour) {
+const t = ctx.currentTime, src = ctx.createBufferSource(), g = ctx.createGain();
+src.buffer = SND.pour; src.loop = true; src.loopStart = .25; src.loopEnd = SND.pour.duration - .05;
+g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(1, t + .08);
+src.connect(g); g.connect(sfxBus); src.start(t);
+pourNodes = { n: src, g, rec: true }; return;
+}
+const t = ctx.currentTime, n = noise(); n.loop = true;
+const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 700; bp.Q.value = .9;
+const lfo = ctx.createOscillator(), lg = ctx.createGain(); lfo.frequency.value = 7; lg.gain.value = 260; lfo.connect(lg); lg.connect(bp.frequency);
+const g = ctx.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.42, t + .12);
+n.connect(bp); bp.connect(g); g.connect(sfxBus); n.start(t); lfo.start(t);
+pourNodes = { n, g, bp, lfo };
+}
+function pourUpdate(level) { if (pourNodes && pourNodes.rec) { pourNodes.n.playbackRate.setTargetAtTime(.96 + level * .1, ctx.currentTime, .2); return; } if (pourNodes) pourNodes.bp.frequency.setTargetAtTime(500 + level * 900, ctx.currentTime, .1); }
+function pourStop() { if (!pourNodes) return; const p = pourNodes, t = ctx.currentTime; p.g.gain.setTargetAtTime(0, t, .06); setTimeout(() => { p.n.stop(); if (p.lfo) p.lfo.stop(); }, 400); pourNodes = null; }
+/* ---------------- Mug rendering ---------------- */
+const liquid = $('#liquid'), sheen = $('#sheen');
+function surf() { const d = 8 + (1 - state.level) * 72; return { y: RIMY + d, rx: ORX - d * .12, ry: ORY - d * .04 }; }
+function renderMug() {
+const m = MUGS[state.mug];
+$('#body').setAttribute('fill', m.fill);
+$('#handle').setAttribute('stroke', state.mug === 'stripe' ? '#9E1F3A' : m.fill);
+$('#rimOuter').setAttribute('fill', m.rim);
+const decal = $('#decal'); decal.innerHTML = '';
+if (m.decal) drawSnowflake(decal, 190, state.name ? 245 : 268, state.name ? 26 : 44, m.decal);
+const t = $('#mugName'); t.textContent = state.name;
+t.setAttribute('fill', m.text); t.setAttribute('stroke', m.stroke); t.setAttribute('stroke-width', state.mug === 'stripe' ? 5 : 2);
+t.setAttribute('font-size', state.name.length > 9 ? 25 : 32);
+}
+function drawSnowflake(g, x, y, r, color) {
+const sg = el('g', { transform: `translate(${x} ${y})`, stroke: color, 'stroke-width': r > 30 ? 3.2 : 2.4, 'stroke-linecap': 'round', fill: 'none' }, g);
+for (let i = 0; i < 6; i++) {
+const a = i * 60;
+const arm = el('g', { transform: `rotate(${a})` }, sg);
+el('line', { x1: 0, y1: 0, x2: 0, y2: -r }, arm);
+el('polyline', { points: `${-r * .22},${-r * .62} 0,${-r * .45} ${r * .22},${-r * .62}` }, arm);
+el('polyline', { points: `${-r * .16},${-r * .9} 0,${-r * .78} ${r * .16},${-r * .9}` }, arm);
+}
+el('circle', { r: r * .1, fill: color, stroke: 'none' }, sg);
+}
+function renderLiquid() {
+const s = surf(), f = FLAVORS[state.flavor];
+$('#lq1').setAttribute('stop-color', f.c1); $('#lq2').setAttribute('stop-color', f.c2);
+liquid.setAttribute('cy', s.y); liquid.setAttribute('rx', s.rx); liquid.setAttribute('ry', s.ry);
+liquid.style.display = state.level > .001 ? '' : 'none';
+sheen.setAttribute('cx', CX - s.rx * .3); sheen.setAttribute('cy', s.y - s.ry * .35); sheen.setAttribute('rx', s.rx * .35);
+sheen.style.display = state.level > .05 ? '' : 'none';
+$('#stream').setAttribute('stroke', f.c2);
+// powder clumps that disappear when stirred
+const sp = $('#speckles'); sp.innerHTML = '';
+const showSpeck = state.level > .2 && state.stir < 1;
+if (showSpeck) {
+const light = state.flavor === 'white' ? '#cdbba2' : '#b07a55';
+speckSeeds.forEach(k => {
+const a = k.a + state.stirAngle * .9;
+el('ellipse', { cx: CX + Math.cos(a) * k.r * s.rx, cy: s.y + Math.sin(a) * k.r * s.ry, rx: k.s, ry: k.s * .45, fill: light, opacity: (1 - state.stir) * .85 }, sp);
+});
+}
+// swirl
+const sw = $('#swirl'); sw.innerHTML = '';
+if (state.level > .2) {
+let d = ''; for (let i = 0; i <= 120; i++) { const t = i / 120, a = t * Math.PI * 5, r = 8 + t * 82; d += (i ? 'L' : 'M') + (Math.cos(a) * r).toFixed(1) + ' ' + (Math.sin(a) * r).toFixed(1); }
+const color = f.swirl || (state.flavor === 'white' ? '#d8c6ab' : '#c79270');
+const op = f.swirl ? .55 : (.1 + state.stir * .12);
+el('path', { d, fill: 'none', stroke: color, 'stroke-width': f.swirl ? 4 : 3, opacity: op, 'stroke-linecap': 'round',
+transform: `translate(${CX} ${s.y}) scale(${s.rx / 100} ${s.ry / 100}) rotate(${state.stirAngle * 57.3})` }, sw);
+if (f.swirl) el('path', { d, fill: 'none', stroke: '#C52A48', 'stroke-width': 2.2, opacity: .55, transform: `translate(${CX} ${s.y}) scale(${s.rx / 100} ${s.ry / 100}) rotate(${state.stirAngle * 57.3 + 30})` }, sw);
+}
+positionMallows();
+renderToppings();
+renderSteam();
+}
+function renderSteam() {
+const st = $('#steam'), h = HEATS[state.heat];
+if (!st.childElementCount) {
+[130, 160, 190, 220, 250].forEach((x, i) => el('path', { d: `M${x} 135 c -13 -18 13 -36 0 -54 s -13 -36 0 -54`, style: `animation-delay:${(i * 0.83) % 4}s` }, st));
+}
+st.style.setProperty('--dur', h.dur + 's');
+const boost = document.body.classList.contains('done') ? 1.25 : 1;
+st.setAttribute('opacity', state.level > .3 ? Math.min(1, h.steam * boost) : 0);
+}
+/* ---------------- Marshmallows ---------------- */
+const mLayer = $('#mallowLayer');
+function mallowPos(m) { const s = surf(); return { x: CX + m.u * s.rx, y: s.y + m.v * s.ry - m.layer * m.h * .55 - m.h * .2 }; }
+function makeMallowNode(m) {
+const outer = el('g', {}), bob = el('g', { class: 'bob', style: `animation-delay:${rand(0, 3).toFixed(2)}s` }, outer), inner = el('g', { transform: `rotate(${m.rot})` }, bob);
+el('rect', { x: -m.w / 2, y: -m.h / 2, width: m.w, height: m.h, rx: m.h * .38, fill: state.toasted ? 'url(#g-toast)' : 'url(#g-mallow)', stroke: 'rgba(0,0,0,.12)', 'stroke-width': .8, class: 'mbody' }, inner);
+el('ellipse', { cx: -m.w * .12, cy: -m.h * .22, rx: m.w * .26, ry: m.h * .14, fill: '#fff', opacity: .8 }, inner);
+m.node = outer; m.inner = inner;
+return outer;
+}
+function orderMallows() { state.mallows.slice().sort((a, b) => (a.layer - b.layer) || (a.v - b.v)).forEach(m => mLayer.appendChild(m.node)); }
+function positionMallows() { state.mallows.forEach(m => { if (m.dropping) return; const p = mallowPos(m); m.node.setAttribute('transform', `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})`); }); }
+function addMallow(kind, atX, quiet) {
+if (state.mallows.length >= MAXM) { toast('That mug has reached maximum fluff ☁️'); return false; }
+const big = kind === 'jumbo';
+const m = { w: big ? 34 : 21, h: big ? 25 : 15, rot: rand(-35, 35), kind };
+const s = surf();
+let best = null;
+for (let i = 0; i < 36; i++) {
+let u, v;
+if (atX != null && i < 18) { u = clamp((atX - CX) / s.rx + rand(-.15, .15), -.8, .8); v = rand(-.7, .7); }
+else { const a = Math.random() * Math.PI * 2, r = Math.sqrt(Math.random()) * .8; u = Math.cos(a) * r; v = Math.sin(a) * r * .85; }
+let layer = 0;
+state.mallows.forEach(o => { const dx = (u - o.u) * s.rx, dy = (v - o.v) * s.ry * 2.3; if (Math.hypot(dx, dy) < (m.w + o.w) * .42) layer = Math.max(layer, o.layer + 1); });
+if (!best || layer < best.layer) best = { u, v, layer };
+if (layer === 0) break;
+}
+Object.assign(m, best);
+state.mallows.push(m);
+mLayer.appendChild(makeMallowNode(m));
+orderMallows();
+dropAnim(m, quiet);
+updateMallowUI();
+return true;
+}
+function dropAnim(m, quiet) {
+m.dropping = true; const target = mallowPos(m), y0 = -50 - rand(0, 30), t0 = performance.now(), dur = 520;
+const step = now => {
+const k = Math.min(1, (now - t0) / dur), e = k * k;
+m.node.setAttribute('transform', `translate(${target.x.toFixed(1)} ${(y0 + (target.y - y0) * e).toFixed(1)})`);
+if (k < 1) requestAnimationFrame(step);
+else {
+m.dropping = false; positionMallows();
+if (!quiet || Math.random() < .5) plop(m.kind === 'jumbo');
+ripple(target.x, surf().y + m.v * surf().ry);
+m.inner.animate([{ transform: `rotate(${m.rot}deg) scale(1.15,.75)` }, { transform: `rotate(${m.rot}deg) scale(.95,1.08)` }, { transform: `rotate(${m.rot}deg) scale(1,1)` }], { duration: 380, easing: 'ease-out' });
+}
+};
+requestAnimationFrame(step);
+}
+function ripple(x, y) {
+const r = el('ellipse', { cx: x, cy: y, rx: 16, ry: 4, fill: 'none', stroke: '#fff', 'stroke-opacity': .5, 'stroke-width': 1.5, class: 'ripple' }, $('#ripples'));
+setTimeout(() => r.remove(), 950);
+}
+function removeMallow() { const m = state.mallows.pop(); if (!m) return; m.node.remove(); pop(); updateMallowUI(); }
+const M_MSGS = [[0, "Go on, they're free."], [1, 'A modest, respectable start.'], [4, 'Now we are talking.'], [9, 'Marshmallow enthusiast detected.'], [16, 'Is there still cocoa under there?'], [26, 'Legendary. Absolutely legendary.'], [40, 'This is a marshmallow mountain now.']];
+function updateMallowUI() {
+const n = state.mallows.length;
+$('#mCount').textContent = n; $('#mWord').textContent = n === 1 ? 'marshmallow' : 'marshmallows';
+let msg = M_MSGS[0][1]; M_MSGS.forEach(([k, t]) => { if (n >= k) msg = t; }); $('#mMsg').textContent = msg;
+}
+/* ---------------- Toppings ---------------- */
+function renderToppings() {
+const L = $('#toppingLayer'); L.innerHTML = '';
+if (state.level < .05) return;
+const s = surf(), T = state.tops;
+const pileTop = state.mallows.length ? Math.max(...state.mallows.map(m => m.layer)) : -1;
+const lift = pileTop >= 0 ? Math.min(30, (pileTop + 1) * 8) : 0;
+if (T.has('cinnamon')) {
+const x1 = CX - s.rx * .55, y1 = s.y, x2 = CX - s.rx * .95, y2 = RIMY - 92;
+el('line', { x1, y1, x2, y2, stroke: '#6b3219', 'stroke-width': 12, 'stroke-linecap': 'round' }, L);
+el('line', { x1: x1 + 2, y1, x2: x2 + 2, y2, stroke: '#a3582e', 'stroke-width': 5, 'stroke-linecap': 'round' }, L);
+el('line', { x1: x1 - 3, y1, x2: x2 - 3, y2, stroke: '#4a2210', 'stroke-width': 2, 'stroke-linecap': 'round', opacity: .7 }, L);
+}
+if (T.has('cane')) {
+const d = `M${CX + s.rx * .72} ${s.y + 2} L${CX + 92} ${RIMY - 58} Q${CX + 98} ${RIMY - 88} ${CX + 116} ${RIMY - 86} Q${CX + 134} ${RIMY - 82} ${CX + 133} ${RIMY - 54} L${CX + 131} ${RIMY - 22}`;
+el('path', { d, fill: 'none', stroke: '#F6F5F7', 'stroke-width': 10, 'stroke-linecap': 'round' }, L);
+el('path', { d, fill: 'none', stroke: '#C52A48', 'stroke-width': 10, 'stroke-dasharray': '7 8', 'stroke-linecap': 'butt' }, L);
+el('path', { d, fill: 'none', stroke: '#fff', 'stroke-width': 2.5, opacity: .5, transform: 'translate(-2 -1)' }, L);
+}
+let region = { x: CX, y: s.y - lift, rx: s.rx * .72, ry: s.ry * .7 };
+if (T.has('cream')) {
+const by = s.y - lift + 2;
+const tiers = [[70, 22, 0, -2], [58, 20, -6, -18], [46, 17, 5, -33], [34, 14, -3, -47], [21, 11, 2, -58], [9, 7, -1, -67]];
+tiers.forEach(([rx, ry, dx, dy]) => {
+el('ellipse', { cx: CX + dx, cy: by + dy, rx, ry, fill: 'url(#g-cream)', stroke: 'rgba(0,0,0,.08)', 'stroke-width': 1 }, L);
+el('path', { d: `M${CX + dx - rx * .8} ${by + dy + ry * .2} Q${CX + dx} ${by + dy + ry * .9} ${CX + dx + rx * .8} ${by + dy + ry * .2}`, fill: 'none', stroke: 'rgba(0,0,0,.07)', 'stroke-width': 1.5 }, L);
+});
+el('path', { d: `M${CX - 1} ${by - 70} q 6 -14 -2 -18`, fill: 'none', stroke: '#fff', 'stroke-width': 5, 'stroke-linecap': 'round' }, L);
+region = { x: CX, y: by - 34, rx: 50, ry: 30 };
+}
+const pt = (k, sc = 1) => ({ x: region.x + Math.cos(k.a) * k.r * region.rx * sc, y: region.y + Math.sin(k.a) * k.r * region.ry * sc });
+if (T.has('shavings')) seeds.slice(0, 16).forEach((k, i) => { const p = pt(k); el('path', { d: `M${p.x} ${p.y} q 4 -5 8 0 q 3 4 7 0`, fill: 'none', stroke: i % 2 ? '#3d1f14' : '#6b3b24', 'stroke-width': 2.6, 'stroke-linecap': 'round', transform: `rotate(${k.rot} ${p.x} ${p.y})` }, L); });
+if (T.has('mint')) seeds.slice(16, 36).forEach((k, i) => { const p = pt(k), z = 2.5 + k.s * 2.5; el('polygon', { points: `${p.x},${p.y - z} ${p.x + z},${p.y + z * .6} ${p.x - z * .8},${p.y + z * .7}`, fill: i % 2 ? '#E04A60' : '#ffffff', transform: `rotate(${k.rot} ${p.x} ${p.y})` }, L); });
+if (T.has('sprinkles')) { const cols = ['#C52A48', '#F3F2F4', '#C9C9CE', '#d4b870', '#9E1F3A']; seeds.slice(36, 72).forEach(k => { const p = pt(k); el('rect', { x: p.x - 3.5, y: p.y - 1.2, width: 7, height: 2.4, rx: 1.2, fill: cols[k.c], transform: `rotate(${k.rot} ${p.x} ${p.y})` }, L); }); }
+if (T.has('gold')) seeds.forEach((k, i) => { const p = pt(k, 1.1); el('circle', { cx: p.x, cy: p.y - 4, r: .8 + k.s * 1.4, fill: i % 3 ? '#d4b870' : '#fff3cf', class: 'twk', style: `animation-delay:${(k.s * 1.8).toFixed(2)}s` }, L); });
+}
+/* ---------------- Spoon & kettle ---------------- */
+function renderSpoon(show) {
+const g = $('#spoon'); g.innerHTML = '';
+if (!show) return;
+const s = surf(), a = state.stirAngle, px = CX + Math.cos(a) * s.rx * .5, py = s.y + Math.sin(a) * s.ry * .5;
+el('ellipse', { cx: px, cy: py, rx: 12, ry: 3.5, fill: 'none', stroke: '#fff', 'stroke-opacity': .35, 'stroke-width': 1.5 }, g);
+const tx = px + 50, ty = RIMY - 120;
+el('line', { x1: px, y1: py, x2: tx, y2: ty, stroke: 'url(#g-spoon)', 'stroke-width': 8, 'stroke-linecap': 'round' }, g);
+el('line', { x1: px + 1, y1: py, x2: tx + 1, y2: ty, stroke: '#fff', 'stroke-width': 2, opacity: .45, 'stroke-linecap': 'round' }, g);
+el('ellipse', { cx: tx + 3, cy: ty - 6, rx: 6, ry: 10, fill: 'url(#g-spoon)', transform: `rotate(22 ${tx + 3} ${ty - 6})` }, g);
+}
+const KX = 22, KY = 4, KPIV = [50, 70], KTIP = [77, 5];
+function setKettle(show, pouring) {
+const k = $('#kettle'), ang = pouring ? 40 : 12;
+k.setAttribute('opacity', show ? 1 : 0);
+k.setAttribute('transform', `translate(${KX} ${KY}) rotate(${ang} ${KPIV[0]} ${KPIV[1]})`);
+// keep the cocoa inside the glass level while it tips, and drain it as the mug fills
+const top = 114 - Math.max(.12, 1 - state.level * .75) * 82;
+$('#decLiquid').setAttribute('transform', `rotate(${-ang} ${KPIV[0]} ${KPIV[1]})`);
+$('#decFill').setAttribute('y', top); $('#decTop').setAttribute('y', top);
+const r = ang * Math.PI / 180, dx = KTIP[0] - KPIV[0], dy = KTIP[1] - KPIV[1];
+return { x: KX + KPIV[0] + dx * Math.cos(r) - dy * Math.sin(r), y: KY + KPIV[1] + dx * Math.sin(r) + dy * Math.cos(r) };
+}
+function drawStream(on) {
+const st = $('#stream');
+if (!on) { st.setAttribute('opacity', 0); return; }
+const tip = setKettle(true, true), s = surf(), w = Math.sin(performance.now() / 70) * 1.5;
+st.setAttribute('d', `M${tip.x} ${tip.y} Q${tip.x + 16} ${tip.y + 8} ${tip.x + 20 + w} ${tip.y + 50} L${tip.x + 21 - w} ${s.y + 4}`);
+st.setAttribute('opacity', 1);
+}
+/* ---------------- UI helpers ---------------- */
+let toastT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2300); }
+function floatText(txt) {
+const f = document.createElement('div'); f.className = 'float'; f.textContent = txt;
+const st = $('#stage'); f.style.left = (st.clientWidth / 2 - 40 + rand(-30, 30)) + 'px'; f.style.top = (st.clientHeight * .18) + 'px';
+st.appendChild(f); setTimeout(() => f.remove(), 1700);
+}
+function svgPoint(evt) { const svg = $('#mug'), p = svg.createSVGPoint(); p.x = evt.clientX; p.y = evt.clientY; return p.matrixTransform(svg.getScreenCTM().inverse()); }
+/* build option UIs */
+const mugOpts = $('#mugOpts');
+Object.entries(MUGS).forEach(([id, m]) => {
+const b = document.createElement('button'); b.className = 'opt'; b.dataset.id = id;
+b.innerHTML = `<span class="sw" style="background:${m.sw}"></span>${m.name}`;
+b.onclick = () => { state.mug = id; renderMug(); markSel(mugOpts, id); pop(); };
+mugOpts.appendChild(b);
+});
+const flavorOpts = $('#flavorOpts');
+Object.entries(FLAVORS).forEach(([id, f]) => {
+const b = document.createElement('button'); b.className = 'opt'; b.dataset.id = id;
+b.innerHTML = `<span class="sw" style="background:radial-gradient(circle at 40% 35%, ${f.c1}, ${f.c2})"></span><span>${f.name}<small>${f.desc}</small></span>`;
+b.onclick = () => { state.flavor = id; markSel(flavorOpts, id); renderLiquid(); pop(); updatePourFill(); };
+flavorOpts.appendChild(b);
+});
+const heatOpts = $('#heatOpts');
+Object.entries(HEATS).forEach(([id, h]) => {
+const b = document.createElement('button'); b.className = 'chip'; b.dataset.id = id;
+b.innerHTML = `${id === 'scorch' ? '🔥 ' : id === 'hot' ? '☕ ' : '🧣 '}${h.name} · ${h.deg}°`;
+b.onclick = () => { state.heat = id; markSel(heatOpts, id); renderSteam(); pop(); };
+heatOpts.appendChild(b);
+});
+const topOpts = $('#topOpts');
+TOPS.forEach(t => {
+const b = document.createElement('button'); b.className = 'chip'; b.dataset.id = t.id;
+b.innerHTML = `<span class="chk">✓</span>${t.name}`;
+b.onclick = () => { if (state.tops.has(t.id)) state.tops.delete(t.id); else { state.tops.add(t.id); swish(.25, 1500, 4000, .12); setTimeout(pop, 120); } b.classList.toggle('sel', state.tops.has(t.id)); renderToppings(); };
+topOpts.appendChild(b);
+});
+function markSel(container, id) { container.querySelectorAll('[data-id]').forEach(b => b.classList.toggle('sel', b.dataset.id === id)); }
+markSel(mugOpts, state.mug); markSel(flavorOpts, state.flavor); markSel(heatOpts, state.heat);
+/* pour */
+let pouring = false, lastT = 0;
+const holdBtn = $('#holdBtn');
+function updatePourFill() {
+const f = FLAVORS[state.flavor];
+$('#pourFill').style.width = (state.level * 100) + '%';
+$('#pourFill').style.background = `linear-gradient(90deg, ${f.c2}, ${f.c1})`;
+$('#pourNext').disabled = state.level < .55;
+const st = $('#pourStatus');
+if (state.level <= 0) st.textContent = '';
+else if (state.level < .55) st.textContent = 'Keep going…';
+else if (state.level < .8) st.textContent = 'Nice. A little more leaves less room for regret.';
+else if (state.level < .97) st.textContent = 'Perfect pour ✦';
+else st.textContent = 'Filled right to the brim!';
+}
+function pourLoop(now) {
+if (!pouring) return;
+const dt = Math.min(.05, (now - lastT) / 1000); lastT = now;
+state.level = Math.min(1, state.level + dt * .3);
+renderLiquid(); drawStream(true); updatePourFill(); pourUpdate(state.level);
+if (Math.random() < .25) ripple(setKettle(true, true).x + 21 + rand(-6, 6), surf().y + rand(-2, 4));
+if (state.level >= 1) { stopPour(); toast('Whoa! Right to the brim 😅'); return; }
+requestAnimationFrame(pourLoop);
+}
+function startPour(e) { if (e) e.preventDefault(); if (pouring || state.level >= 1) return; pouring = true; holdBtn.classList.add('pouring'); holdBtn.textContent = 'Pouring… let go to stop'; setKettle(true, true); pourStart(); lastT = performance.now(); requestAnimationFrame(pourLoop); }
+function stopPour() { if (!pouring) return; pouring = false; holdBtn.classList.remove('pouring'); holdBtn.textContent = state.level >= 1 ? 'All full!' : 'Press & hold to pour more'; drawStream(false); setKettle(true, false); pourStop(); }
+holdBtn.addEventListener('pointerdown', startPour);
+['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => holdBtn.addEventListener(ev, stopPour));
+holdBtn.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) startPour(e); });
+holdBtn.addEventListener('keyup', e => { if (e.key === ' ' || e.key === 'Enter') stopPour(); });
+holdBtn.addEventListener('contextmenu', e => e.preventDefault());
+/* stir */
+let stirring = false, lastAng = null, stirTotal = 0, turnsClinked = 0;
+function stirAt(p) {
+const s = surf(), a = Math.atan2((p.y - s.y) / (s.ry * 2.2), (p.x - CX) / s.rx);
+if (lastAng !== null) { let d = a - lastAng; if (d > Math.PI) d -= 2 * Math.PI; if (d < -Math.PI) d += 2 * Math.PI; applyStir(d); }
+lastAng = a;
+}
+function applyStir(d) {
+state.stirAngle += d; stirTotal += Math.abs(d);
+const goal = Math.PI * 2 * 3; state.stir = clamp(stirTotal / goal, 0, 1);
+const turns = Math.floor(stirTotal / (Math.PI * 2)); if (turns > turnsClinked) { turnsClinked = turns; clink(); }
+$('#stirBar').style.width = (state.stir * 100) + '%';
+if (state.stir >= 1 && $('#stirNext').disabled) { $('#stirNext').disabled = false; $('#stirStatus').textContent = 'Silky smooth. Not a lump in sight ✦'; chime(); }
+else if (state.stir < 1) $('#stirStatus').textContent = state.stir > .5 ? 'Almost there, keep swirling…' : 'Round and round we go…';
+renderLiquid(); renderSpoon(true);
+}
+$('#autoStir').onclick = () => {
+const t0 = performance.now(); let prev = 0;
+const run = now => { const k = Math.min(1, (now - t0) / 2600), target = k * Math.PI * 2 * 3.05; applyStir(target - prev); prev = target; if (k < 1) requestAnimationFrame(run); };
+requestAnimationFrame(run);
+};
+/* mug interactions */
+const mugSvg = $('#mug');
+mugSvg.addEventListener('pointerdown', e => {
+if (state.step === 3) { stirring = true; lastAng = null; mugSvg.setPointerCapture(e.pointerId); stirAt(svgPoint(e)); }
+else if (state.step === 4) { const p = svgPoint(e); addMallow(Math.random() < .2 ? 'jumbo' : 'mini', p.x); }
+else if (state.step === 2) { startPour(e); }
+});
+mugSvg.addEventListener('pointermove', e => { if (stirring) stirAt(svgPoint(e)); });
+['pointerup', 'pointercancel'].forEach(ev => mugSvg.addEventListener(ev, () => { stirring = false; lastAng = null; if (state.step === 2) stopPour(); }));
+mugSvg.addEventListener('pointerleave', () => { if (state.step === 2) stopPour(); });
+/* marshmallow buttons */
+$('#addMini').onclick = () => addMallow('mini');
+$('#addJumbo').onclick = () => addMallow('jumbo');
+$('#addHandful').onclick = () => { for (let i = 0; i < 6; i++) setTimeout(() => addMallow(Math.random() < .25 ? 'jumbo' : 'mini', null, true), i * 110); };
+$('#undoM').onclick = removeMallow;
+$('#toastBtn').onclick = () => {
+state.toasted = !state.toasted; $('#toastBtn').classList.toggle('sel', state.toasted);
+mLayer.querySelectorAll('.mbody').forEach(r => r.setAttribute('fill', state.toasted ? 'url(#g-toast)' : 'url(#g-mallow)'));
+if (state.toasted) { toast('Toasty! 🔥'); swish(.5, 300, 900, .2); }
+};
+/* name & serve */
+$('#nameIn').addEventListener('input', e => { state.name = e.target.value.trim().slice(0, 14); renderMug(); });
+$('#serveBtn').onclick = serve;
+$('#nameIn').addEventListener('keydown', e => { if (e.key === 'Enter') serve(); });
+function serve() {
+document.body.classList.add('done');
+go(7);
+chime(); setTimeout(chime, 450); burst();
+const f = FLAVORS[state.flavor], h = HEATS[state.heat], n = state.mallows.length;
+const who = state.name ? `${state.name}'s` : 'Your';
+$('#doneTitle').innerHTML = `${escapeHtml(who)} cocoa is <em>ready</em>`;
+const tops = TOPS.filter(t => state.tops.has(t.id)).map(t => t.name.toLowerCase());
+$('#recipe').innerHTML = [
+['Mug', MUGS[state.mug].name],
+['Cocoa', f.name],
+['Temp', `${h.name}, ${h.deg}°`],
+['Mallows', n === 0 ? 'None (bold choice)' : `${n}${state.toasted ? ', fire-toasted' : ''}`],
+['Toppings', tops.length ? tops.join(', ') : 'Keeping it classic'],
+].map(([k, v]) => `<li><span>${k}</span>${escapeHtml(v)}</li>`).join('');
+state.sips = 0; $('#sips').textContent = '';
+renderSteam();
+}
+function escapeHtml(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+/* sip / blow */
+let sipping = false;
+const SIP_LINES = ['Mmm…', 'Ahh…', 'So cozy', 'Perfect.', 'Warm hugs', 'Yesss'];
+$('#sipBtn').onclick = () => {
+if (sipping) return;
+if (state.level < .2) { refill(); return; }
+if (state.heat === 'scorch' && state.sips === 0) { toast("Hot hot hot! Maybe blow on it first? 🔥"); }
+sipping = true; mugSvg.classList.add('sip'); sipSound(); document.body.classList.add('warm');
+setTimeout(() => {
+animateLevel(Math.max(.15, state.level - .1), 700);
+floatText(SIP_LINES[state.sips % SIP_LINES.length]);
+}, 350);
+setTimeout(() => {
+mugSvg.classList.remove('sip'); sipping = false; state.sips++;
+setTimeout(() => document.body.classList.remove('warm'), 1200);
+if (state.level < .2) { $('#sipBtn').textContent = 'Refill please! ☕'; $('#sips').textContent = 'All gone. That was a good one.'; }
+else $('#sips').textContent = `${state.sips} sip${state.sips > 1 ? 's' : ''} in. Pure coziness.`;
+}, 1300);
+};
+function refill() {
+$('#sipBtn').textContent = 'Take a sip'; pourStart(); toast('Topping you up… ☕');
+animateLevel(.9, 1600, () => { pourStop(); chime(); });
+}
+function animateLevel(to, dur, done) {
+const from = state.level, t0 = performance.now();
+const step = now => { const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3); state.level = from + (to - from) * e; renderLiquid(); if (k < 1) requestAnimationFrame(step); else if (done) done(); };
+requestAnimationFrame(step);
+}
+$('#blowBtn').onclick = () => {
+swish(.9, 300, 1200, .35);
+const st = $('#steam'); st.animate([{ transform: 'translateX(0)', opacity: st.getAttribute('opacity') }, { transform: 'translateX(-40px)', opacity: 0 }, { transform: 'translateX(0)', opacity: st.getAttribute('opacity') }], { duration: 1600, easing: 'ease-out' });
+if (state.heat === 'scorch') { state.heat = 'hot'; toast('Ahh, much better. Perfectly hot now.'); }
+else if (state.heat === 'hot') toast('Fwoosh. Just right for sipping.');
+else toast('It was already cozy, but okay 😄');
+setTimeout(renderSteam, 1600);
+};
+/* save picture */
+$('#saveBtn').onclick = async () => {
+try {
+const clone = mugSvg.cloneNode(true);
+clone.setAttribute('xmlns', SVGNS); clone.setAttribute('width', 760); clone.setAttribute('height', 836);
+clone.removeAttribute('class'); clone.removeAttribute('style');
+clone.querySelectorAll('#kettle,#spoon,#stream,#ripples').forEach(n => n.remove());
+clone.querySelectorAll('#steam path').forEach((p, i) => { p.setAttribute('fill', 'none'); p.setAttribute('stroke', '#fff'); p.setAttribute('stroke-width', 9); p.setAttribute('stroke-linecap', 'round'); p.setAttribute('opacity', .32); p.setAttribute('transform', `translate(0 ${-10 - (i % 2) * 18})`); });
+const str = new XMLSerializer().serializeToString(clone);
+const img = new Image(); img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(str);
+await img.decode();
+const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d');
+g.fillStyle = '#0D0D0F'; g.fillRect(0, 0, W, H);
+let rg = g.createRadialGradient(W / 2, H * 1.05, 50, W / 2, H * 1.05, 900); rg.addColorStop(0, 'rgba(197,42,72,.6)'); rg.addColorStop(1, 'rgba(13,13,15,0)'); g.fillStyle = rg; g.fillRect(0, 0, W, H);
+rg = g.createRadialGradient(W / 2, H * .55, 20, W / 2, H * .55, 520); rg.addColorStop(0, 'rgba(224,74,96,.22)'); rg.addColorStop(1, 'rgba(13,13,15,0)'); g.fillStyle = rg; g.fillRect(0, 0, W, H);
+for (let i = 0; i < 110; i++) { const sp = FLAKES[pickFlake()], z = sp.w * 2; g.save(); g.globalAlpha = rand(.35, .9); g.translate(rand(0, W), rand(0, H)); g.rotate(rand(0, 6.28)); g.drawImage(sp.c, -z / 2, -z / 2, z, z); g.restore(); }
+g.drawImage(img, (W - 760) / 2 + 10, 300, 760, 836);
+g.textAlign = 'center';
+g.fillStyle = '#d4b870'; g.font = '600 26px Inter, sans-serif'; g.fillText('THE COCOA BAR', W / 2, 110);
+g.fillStyle = '#F3F2F4'; g.font = 'italic 700 84px Fraunces, Georgia, serif';
+g.fillText(state.name ? `${state.name}'s Cocoa` : 'My Cup of Cocoa', W / 2, 205);
+g.fillStyle = '#AAA9AE'; g.font = '500 30px Inter, sans-serif';
+const n = state.mallows.length;
+g.fillText(`${FLAVORS[state.flavor].name} · ${n} marshmallow${n === 1 ? '' : 's'}`, W / 2, 262);
+g.fillStyle = '#d4b870'; g.font = 'italic 500 36px Fraunces, Georgia, serif'; g.fillText(SET.imageLine, W / 2, H - 70);
+const blob = await new Promise(r => c.toBlob(r, 'image/png'));
+const file = new File([blob], 'my-cocoa.png', { type: 'image/png' });
+if (navigator.canShare && navigator.canShare({ files: [file] }) && /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)) {
+await navigator.share({ files: [file], title: 'My cocoa' });
+} else {
+const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'my-cocoa.png'; document.body.appendChild(a); a.click(); a.remove();
+toast('Saved! Share it with the group 📸');
+}
+} catch (err) { if (err && err.name !== 'AbortError') toast('Hmm, couldn’t save. Try a screenshot!'); }
+};
+$('#againBtn').onclick = () => {
+state.mallows.forEach(m => m.node.remove()); state.mallows = []; state.level = 0; state.stir = 0; state.stirAngle = 0; stirTotal = 0; turnsClinked = 0;
+state.tops.clear(); state.toasted = false; state.sips = 0;
+topOpts.querySelectorAll('.chip').forEach(c => c.classList.remove('sel')); $('#toastBtn').classList.remove('sel');
+$('#stirBar').style.width = '0'; $('#stirNext').disabled = true; $('#stirStatus').textContent = 'Round and round we go…';
+$('#holdBtn').textContent = 'Press & hold to pour'; $('#sipBtn').textContent = 'Take a sip';
+document.body.classList.remove('done'); updateMallowUI(); renderMug(); renderLiquid(); go(0);
+};
+function enter(n) { state.step = n - 1; setKettle(state.step === 2, false); drawStream(false); renderSpoon(state.step === 3); if (state.step === 2) updatePourFill(); }
+renderMug(); renderLiquid(); updateMallowUI();
+return { enter, loadSounds, reset: () => $('#againBtn').onclick(), summary: () => { const n = state.mallows.length; return `a ${FLAVORS[state.flavor].name} cocoa with ${n} marshmallow${n === 1 ? '' : 's'}`; } };
+})();
+function summary() {
+if (state.proj === 'cocoa') return Cocoa.summary();
+if (state.proj === 'wreath') { const n = W.orns.length; return `a ${GREENS[W.green].name} wreath with ${n} ornament${n === 1 ? '' : 's'}`; }
+const n = H.candies.length; return `a ${STYLES[H.style].name} gingerbread house with ${n} piece${n === 1 ? '' : 's'} of candy`;
+}
+function applyNames() {
+const n = CARD.to; if (!n) return;
+$('#wName').value = n.slice(0, 16); $('#nameIn').value = n.slice(0, 14);
+$('#hName').value = (n + "'s Place").length <= 14 ? n + "'s Place" : n.slice(0, 14);
+}
+let booted = false, inApp = false, draft = {};
+function boot() { if (booted) return; booted = true; initAudio(); if (ctx) { ctx.resume(); startMusic(); startFire(); Cocoa.loadSounds(); } }
+const cardEl = $('#card');
+function view(id) { $$('.cv').forEach(v => v.classList.toggle('on', v.id === id)); cardEl.classList.remove('hide'); cardEl.scrollTop = 0; }
+function closeCard() { cardEl.classList.add('hide'); }
+function enterApp() { boot(); inApp = true; closeCard(); }
+function linkFor(o) { const p = new URLSearchParams(); Object.keys(o).forEach(k => { if (o[k]) p.set(k, o[k]); }); return location.origin + location.pathname + '?' + p.toString(); }
+const STARTERS = [['Seat by the fire', 'Merry Christmas! I saved you a seat by the fire. Come make something cozy.'], ['Thinking of you', "Thinking of you this Christmas. Here's a little something to make you smile."], ['Take five', 'You deserve a break. Take five minutes, get cozy and make something fun.'], ['Thank you', "Thank you for being you this year. This one's on me."]];
+STARTERS.forEach(([l, t]) => { const b = document.createElement('button'); b.className = 'chip'; b.type = 'button'; b.textContent = l; b.onclick = () => { $('#cMsg').value = t; pop(); }; $('#starters').appendChild(b); });
+function compose(o) {
+draft = o || {};
+$('#cFrom').value = draft.from || ''; $('#cTo').value = draft.to || ''; $('#cMsg').value = draft.msg || STARTERS[0][1];
+$('#makeTitle').innerHTML = draft.made ? 'Send it <em>back</em>' : 'Send a card with a <em>surprise</em> inside';
+$('#makeLead').textContent = draft.made ? 'Your card tells them what you made, and they get to make something too.' : 'Write a quick note. Your friend opens the card, then gets to make their own cocoa, wreath or gingerbread house.';
+$('#skipLink').style.display = inApp ? 'none' : ''; $('#cardClose').style.display = inApp ? '' : 'none';
+view('makeView');
+}
+$('#sealBtn').onclick = () => {
+const from = $('#cFrom').value.trim(), to = $('#cTo').value.trim(), m = $('#cMsg').value.trim();
+if (!from || !to) { const f = $(from ? '#cTo' : '#cFrom'); f.focus(); f.style.borderColor = 'var(--rose)'; return; }
+draft.url = linkFor({ to, from, m, made: draft.made, d: draft.d }); draft.toName = to; draft.fromName = from;
+$('#cLink').value = draft.url;
+$('#shareLead').textContent = `Send this link to ${to} by text, email or DM. When they open it, your card is waiting.`;
+view('shareView'); chime();
+};
+function copyLink(btn) {
+const i = $('#cLink'), label = btn.textContent, done = () => { btn.textContent = 'Copied ✓'; setTimeout(() => { btn.textContent = label; }, 1800); };
+const old = () => { i.select(); try { document.execCommand('copy'); } catch (e) {} done(); };
+if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(i.value).then(done, old); else old();
+}
+if (!navigator.share) { $('#shareBtn').textContent = 'Copy the link 💌'; $('#copyBtn').style.display = 'none'; }
+$('#copyBtn').onclick = () => copyLink($('#copyBtn'));
+$('#cLink').onclick = e => e.target.select();
+$('#shareBtn').onclick = () => {
+if (!navigator.share) { copyLink($('#shareBtn')); return; }
+navigator.share({ title: `A Christmas card for ${draft.toName}`, text: `${draft.fromName} sent you a Christmas card. Open it, there's a surprise inside.`, url: draft.url }).catch(() => {});
+};
+$('#previewBtn').onclick = () => window.open(draft.url, '_blank');
+$('#anotherLink').onclick = e => { e.preventDefault(); compose({ from: draft.fromName }); };
+$('#playLink').onclick = e => { e.preventDefault(); enterApp(); };
+$('#skipLink').onclick = e => { e.preventDefault(); enterApp(); chime(); };
+$('#cardClose').onclick = closeCard;
+$('#giftBtn').onclick = () => { enterApp(); swish(.3, 800, 2600, .1); };
+$('#env').onclick = () => { const e = $('#env'); if (e.classList.contains('open')) return; boot(); chime(); e.classList.add('open'); setTimeout(() => { view('letterView'); chime(); }, 1500); };
+$$('.done-actions').forEach(da => {
+const mk = (cls, txt, fn) => { const b = document.createElement('button'); b.className = cls; b.textContent = txt; b.onclick = fn; da.appendChild(b); };
+mk('btn-ghost', 'Make something else', () => { document.body.classList.remove('done'); go(0); });
+if (CARD.from) mk('btn', `Send it back to ${CARD.from} 💌`, () => compose({ to: CARD.from, from: CARD.to, msg: 'I opened your card and made this for you. Merry Christmas!', made: state.proj, d: summary() }));
+mk('btn-ghost full', 'Send a card to a friend ✉️', () => compose({ from: CARD.to }));
+});
+$('#againBtn').style.gridColumn = '';
+const lk = (u, t) => `<a href="${escapeHtml(u)}" target="_blank" rel="noopener">${escapeHtml(t)}</a>`;
+const footHtml = (SET.myLink ? lk(SET.myLink, SET.myLinkLabel || SET.myLink) + '<br>' : '') + 'Built on ACTivate AI. ' + lk(TEMPLATE_URL, 'Want your own version to send? Get the free template in Spark Starters') + (SET.privacyUrl || SET.termsUrl ? '<br>' : '') + (SET.privacyUrl ? lk(SET.privacyUrl, 'Privacy Policy') : '') + (SET.privacyUrl && SET.termsUrl ? ' · ' : '') + (SET.termsUrl ? lk(SET.termsUrl, 'Terms of Service') : '');
+$$('.foot,.cfoot').forEach(f => { f.innerHTML = footHtml; });
+$$('.signoff').forEach(s => { s.textContent = SET.signoff; });
+if (SET.hostName) { $$('.brand').forEach(b => { b.innerHTML = `${escapeHtml(SET.hostName)}'s Holiday <em>Workshop</em>`; }); $('#makeEyebrow').textContent = `${SET.hostName}'s Fireside Christmas Cards`; }
+$$('.step').forEach(s => { const p = s.dataset.proj, n = +s.dataset.step, tot = p === 'cocoa' ? 8 : 7; if (p !== 'all' && n < tot) s.querySelector('.step-label').textContent = `Step ${n + 1} of ${tot}`; });
+if (CARD.to || CARD.from) {
+$('#envTo').textContent = CARD.to ? 'For ' + CARD.to : 'For you'; $('#envFrom').textContent = CARD.from ? 'from ' + CARD.from : '';
+$('#lDear').textContent = CARD.to ? `Dear ${CARD.to},` : 'Hello,';
+$('#lMsg').textContent = CARD.msg || 'Merry Christmas! I saved you a seat by the fire.';
+if (CARD.made && CARD.d) { const lm = $('#lMade'); lm.style.display = 'block'; lm.textContent = `${CARD.from || 'Your friend'} made you ${CARD.d}.`; $('#giftBtn').textContent = 'Now make one yourself 🎁'; }
+$('#lSign').textContent = CARD.from ? '♥ ' + CARD.from : '';
+if (CARD.from) { $('#pickTitle').innerHTML = `${escapeHtml(CARD.from)} saved you a seat by the <em>fire</em>`; $('#pickSub').textContent = 'Pick your gift. When you finish, you can come back and make the others too.'; }
+applyNames(); view('envView');
+} else compose({});
+projOpts.querySelectorAll('.sel').forEach(b => b.classList.remove('sel'));
+/* init */
+buildBase(); buildSprigs(); setDough(); updateBakeUI(); updateWrapUI(); updateOrnUI(); updateCandyUI(); go(0);
+})();
+</script>
+</body>
+</html>
